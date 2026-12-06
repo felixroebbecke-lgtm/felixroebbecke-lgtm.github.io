@@ -17,10 +17,12 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 
 | File | Shows | Shape |
 |---|---|---|
-| `radar-frontend-60ghz.jpg` | 60 GHz radar frontend | 16:9, about 1600 px wide |
-| `rotary-joint.jpg` | 3D-printed rotary joint | 3:2 |
-| `horn-array-90ghz.jpg` | 90 GHz horn antenna array | 3:2 |
-| `waveguide-transition.jpg` | Coplanar to groove gap-waveguide transition | 3:2 |
+| `radar-frontend-ku-band.jpg` | Ku-band radar frontend | 16:9, about 1600 px wide |
+| `rotary-joint.jpg` | Rotary joint with mode converter | 3:2 |
+| `mmic-mounting-w-band.jpg` | W-band MMIC mounted on a PCB | 3:2 |
+| `drone-radar-frontend-v-band.jpg` | V-band frontend for drone detection | 3:2 |
+| `mimo-radar-test-pcb.jpg` | Test PCB for MIMO radar-on-chip | 3:2 |
+| `direction-seeking-array.jpg` | Direction-seeking antenna array | 3:2 |
 | `drone-antenna-test.jpg` | Still image for the drone test video | 3:2 |
 
 Other shapes work too; the page crops them around the centre. Try to stay under 500 KB per photo.
