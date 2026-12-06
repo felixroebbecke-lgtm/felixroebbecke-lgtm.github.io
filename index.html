@@ -26,6 +26,7 @@
     <a class="home" href="#top">Felix S-R</a>
     <nav aria-label="Main">
       <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
     </nav>
@@ -38,13 +39,14 @@
     <section class="hero" id="top">
       <div class="wrap hero-text">
         <h1>Felix <span>Schulze-Röbbecke</span></h1>
-        <p>RF systems engineer. I design, simulate and test millimetre-wave radar frontends, antennas and gap-waveguide hardware.</p>
+        <p class="role">RF Systems Engineer | M.Eng. Electrical Engineering</p>
+        <p class="intro">I design, simulate and test millimetre-wave radar frontends, antennas and gap-waveguide hardware.</p>
       </div>
 
       <!-- Animated drawing, made by assets/waveguide.js -->
-      <figure class="guide">
+      <figure class="guide wrap">
         <canvas id="waveguide" role="img" aria-label="Animated drawing of a wave travelling through a groove between metal pins and radiating from a horn antenna."></canvas>
-        <figcaption class="wrap">
+        <figcaption>
           <span>In a gap waveguide, rows of metal pins keep the wave inside the groove. Here it leaves through a horn antenna. Illustration, not simulation data.</span>
           <button type="button" id="wave-toggle" data-pause="Pause animation" data-play="Play animation" hidden>Pause animation</button>
         </figcaption>
@@ -56,6 +58,9 @@
          To add a real photo, save it over the temp file with the SAME NAME.
          Nothing else needs to change, except the alt text here and in
          de/index.html, which should describe what the real photo shows.
+
+         The lines below each photo are in <dl class="specs">. To add the software used,
+         copy a row, for example: <div><dt>Tools</dt><dd>CST Studio Suite</dd></div>
     -->
     <section class="wrap section" id="projects">
       <h2>Projects</h2>
@@ -63,42 +68,58 @@
       <article class="project lead">
         <div>
           <h3>60 GHz radar frontend in gap-waveguide technology</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>For my master's thesis I investigated gap-waveguide technology by developing and testing a complete 60 GHz radar frontend system.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
         </div>
         <!-- PHOTO: replace assets/images/radar-frontend-60ghz.jpg -->
         <img src="assets/images/radar-frontend-60ghz.jpg" alt="Photo to follow: 60 GHz radar frontend" width="1600" height="900">
+        <dl class="specs">
+          <div><dt>Technology</dt><dd>Gap waveguide, 60 GHz (V-band), radar frontend</dd></div>
+          <div><dt>Methods</dt><dd>System development, testing</dd></div>
+        </dl>
       </article>
 
       <div class="project-grid">
         <article class="project">
           <h3>3D-printed rotary joint</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>A novel rotary joint with a mode converter from rectangular TE<sub>10</sub> to circular TM<sub>01</sub>, engineered and tested in gap-waveguide technology.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
           <!-- PHOTO: replace assets/images/rotary-joint.jpg -->
           <img src="assets/images/rotary-joint.jpg" alt="Photo to follow: 3D-printed rotary joint" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Gap waveguide, 3D printing, TE<sub>10</sub> to TM<sub>01</sub> mode conversion</dd></div>
+            <div><dt>Methods</dt><dd>Component design, testing</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>90 GHz horn antenna array</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>A high-performance horn array, developed and tested for a radar system that detects drones.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
           <!-- PHOTO: replace assets/images/horn-array-90ghz.jpg -->
           <img src="assets/images/horn-array-90ghz.jpg" alt="Photo to follow: 90 GHz horn antenna array" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Horn antenna array, 90 GHz (W-band), drone detection radar</dd></div>
+            <div><dt>Methods</dt><dd>Antenna development, testing</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>Coplanar to groove gap-waveguide transition</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>A 3D-printed transition from coplanar waveguide to groove gap waveguide, designed and characterized.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
           <!-- PHOTO: replace assets/images/waveguide-transition.jpg -->
           <img src="assets/images/waveguide-transition.jpg" alt="Photo to follow: coplanar to groove gap-waveguide transition" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Coplanar waveguide, groove gap waveguide, 3D printing</dd></div>
+            <div><dt>Methods</dt><dd>Transition design, characterization</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>Drone-controlled antenna test system</h3>
+          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Germany</p>
           <p>A drone with GPS correction data, used to measure how well direction-seeking antennas perform.</p>
-          <p class="where">Schönhofer Sales and Engineering, 2018 – 2020</p>
           <!-- VIDEO: this spot is reserved for a video. For now it shows a temp picture.
                When the video is ready, delete the <img> line below and use ONE of these:
 
@@ -110,63 +131,104 @@
                <video controls preload="none" poster="assets/images/drone-antenna-test.jpg"><source src="assets/videos/drone-antenna-test.mp4" type="video/mp4"></video>
           -->
           <img src="assets/images/drone-antenna-test.jpg" alt="Video to follow: drone-controlled antenna test" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Drone, GPS correction data, direction-seeking antennas</dd></div>
+            <div><dt>Methods</dt><dd>Test system development, antenna measurement</dd></div>
+          </dl>
         </article>
 
         <!-- These two have no picture yet. To add one, copy an <img> line from above. -->
         <article class="project">
           <h3>Software defined radio against jamming</h3>
+          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Germany</p>
           <p>For my bachelor's thesis I developed a software defined radio system for running AI algorithms that make radio links more immune to jamming.</p>
-          <p class="where">Schönhofer Sales and Engineering, 2018 – 2020</p>
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Software defined radio, AI algorithms, jamming immunity</dd></div>
+            <div><dt>Methods</dt><dd>Radio system development</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>Body-worn wireless sensors</h3>
+          <p class="where"><b>Griffith University</b> | 2017 – 2018 | Brisbane, Australia</p>
           <p>Sensor networks that detect motion, using custom parasitic element antennas and specialized clothing materials.</p>
-          <p class="where">Griffith University, Brisbane, 2017 – 2018</p>
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Wireless sensor networks, parasitic element antennas, specialized clothing materials</dd></div>
+            <div><dt>Methods</dt><dd>Antenna design, motion detection</dd></div>
+          </dl>
         </article>
       </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="wrap section" id="education">
+      <h2>Education</h2>
+      <ol class="entries">
+        <li>
+          <p class="dates">03.2020 – 09.2026 | Sankt Augustin, Germany</p>
+          <div>
+            <h3>M.Eng. Electronic System Development</h3>
+            <p class="where">Bonn-Rhein-Sieg University of Applied Sciences</p>
+            <p>Focus on high-frequency systems, radar engineering and RF frontend simulation. Elected member of the student council and elected international tutor for the Studierendenwerk Bonn dormitories.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">09.2016 – 09.2020 | Sankt Augustin, Germany</p>
+          <div>
+            <h3>B.Eng. Electrical Engineering</h3>
+            <p class="where">Bonn-Rhein-Sieg University of Applied Sciences</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">02.2014 – 02.2016 | Hennef, Germany</p>
+          <div>
+            <h3>Vocational education, college entrance qualification (Fachhochschulreife)</h3>
+            <p class="where">Carl-Reuther-Berufskolleg</p>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <!-- ============ EXPERIENCE ============
          To add an entry, copy one whole <li>...</li> block. Newest first.
     -->
-    <section class="wrap section split" id="experience">
+    <section class="wrap section" id="experience">
       <h2>Experience</h2>
       <ol class="entries">
         <li>
-          <p class="dates">03.2021 – 07.2026</p>
+          <p class="dates">03.2021 – 07.2026 | Bonn, Germany</p>
           <div>
             <h3>Student Research Assistant, Frontend Design &amp; Simulation</h3>
-            <p class="where">Fraunhofer Institute for High Frequency Physics and Radar Techniques FHR, Bonn</p>
+            <p class="where">Fraunhofer Institute for High Frequency Physics and Radar Techniques FHR</p>
             <p>Gap-waveguide components, antennas and radar frontends from design to measurement, including MMIC mounting.</p>
           </div>
         </li>
         <li>
-          <p class="dates">06.2018 – 03.2020</p>
+          <p class="dates">06.2018 – 03.2020 | Siegburg, Germany</p>
           <div>
             <h3>Working Student, RF Communications</h3>
-            <p class="where">Schönhofer Sales and Engineering GmbH, Siegburg</p>
+            <p class="where">Schönhofer Sales and Engineering GmbH</p>
             <p>Software defined radio and antenna measurement.</p>
           </div>
         </li>
         <li>
-          <p class="dates">08.2017 – 03.2018</p>
+          <p class="dates">08.2017 – 03.2018 | Brisbane, Australia</p>
           <div>
             <h3>Research Intern</h3>
-            <p class="where">Griffith University Research Centre for Wireless Monitoring &amp; Application, Brisbane</p>
+            <p class="where">Griffith University Research Centre for Wireless Monitoring &amp; Application</p>
             <p>Body-worn wireless sensor networks and antenna design.</p>
           </div>
         </li>
         <li>
-          <p class="dates">02.2016 – 09.2016</p>
+          <p class="dates">02.2016 – 09.2016 | Windeck, Germany</p>
           <div>
             <h3>Electronics Technician Intern, Industrial Engineering</h3>
-            <p class="where">WMV Apparatebau GmbH, Windeck</p>
+            <p class="where">WMV Apparatebau GmbH</p>
             <p>Industrial automation, control cabinets, wiring and electrical troubleshooting.</p>
           </div>
         </li>
         <li>
-          <p class="dates">10.2012 – 03.2014</p>
+          <p class="dates">10.2012 – 03.2014 | Bonn, Germany</p>
           <div>
             <h3>Voluntary Social Year (FSJ)</h3>
             <p class="where">German Red Cross / University Hospital Bonn</p>
@@ -175,37 +237,8 @@
       </ol>
     </section>
 
-    <!-- ============ EDUCATION ============ -->
-    <section class="wrap section split" id="education">
-      <h2>Education</h2>
-      <ol class="entries">
-        <li>
-          <p class="dates">03.2020 – 09.2026</p>
-          <div>
-            <h3>M.Eng. Electronic System Development</h3>
-            <p class="where">Bonn-Rhein-Sieg University of Applied Sciences</p>
-            <p>Focus on high-frequency systems, radar engineering and RF frontend simulation. Elected member of the student council and elected international tutor for the Studierendenwerk Bonn dormitories.</p>
-          </div>
-        </li>
-        <li>
-          <p class="dates">09.2016 – 09.2020</p>
-          <div>
-            <h3>B.Eng. Electrical Engineering</h3>
-            <p class="where">Bonn-Rhein-Sieg University of Applied Sciences</p>
-          </div>
-        </li>
-        <li>
-          <p class="dates">02.2014 – 02.2016</p>
-          <div>
-            <h3>Vocational education, college entrance qualification (Fachhochschulreife)</h3>
-            <p class="where">Carl-Reuther-Berufskolleg, Hennef</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
     <!-- ============ SKILLS ============ -->
-    <section class="wrap section split" id="skills">
+    <section class="wrap section" id="skills">
       <h2>Skills</h2>
       <dl class="skills">
         <div><dt>RF and hardware</dt><dd>Electromagnetic band-gap structures, mmWave antennas and radar frontends, software defined radio systems</dd></div>

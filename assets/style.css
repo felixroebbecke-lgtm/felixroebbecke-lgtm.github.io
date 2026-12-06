@@ -1,18 +1,15 @@
-/* Colours: milled aluminium, plus the red and blue of an E-field plot.
-   The same red and blue are set in waveguide.js. */
+/* Colours, type and lines follow Felix's CV, so the two look like one set.
+   waveguide.js uses the same blues. */
 :root {
   color-scheme: light;
-  --ground: #eef0f0;
-  --metal: #d9dddd;
-  --line: #bcc3c4;
-  --ink: #14191f;
-  --muted: #4d575e;
-  --blue: #1746c7;
-  --red: #d6301d;
-
-  /* Fonts already on the visitor's device: no requests to font servers. */
-  --display: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif;
-  --body: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --navy: #0f2c59;    /* name, section titles */
+  --blue: #1e40af;    /* job title, companies, links */
+  --ink: #0f172a;     /* entry titles */
+  --text: #1e293b;    /* running text */
+  --muted: #475569;   /* dates and places */
+  --line: #cbd5e1;    /* line under section titles */
+  --hairline: #e2e8f0;
+  --tint: #f8fafc;    /* label column in tables */
 }
 
 * { box-sizing: border-box; }
@@ -21,24 +18,25 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--ground);
-  color: var(--ink);
-  font: 1.0625rem/1.6 var(--body);
+  background: #fff;
+  color: var(--text);
+  font: 1rem/1.6 Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif;
 }
 
 h1, h2, h3, p, ol, dl, dd, figure { margin: 0; padding: 0; }
 ol { list-style: none; }
 sub { line-height: 0; }
 
-h1, h2, h3 {
-  font-family: var(--display);
-  font-weight: 600;
-  line-height: 1.15;
-  text-wrap: balance;
+h1, h2, h3 { font-weight: 700; line-height: 1.25; }
+h1, h2 { color: var(--navy); text-transform: uppercase; }
+h2 {
+  margin-bottom: 1.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.375rem;
+  letter-spacing: 0.03em;
 }
-
-h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); }
-h3 { font-size: 1.3rem; }
+h3 { color: var(--ink); font-size: 1.125rem; }
 
 a { color: var(--blue); text-underline-offset: 0.2em; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
@@ -49,12 +47,12 @@ img, video, iframe {
   height: auto;
   border: 0;
   object-fit: cover;
-  background: var(--metal);
+  background: var(--hairline);
 }
 
 .wrap {
   width: 100%;
-  max-width: 78rem;
+  max-width: 66rem;
   margin-inline: auto;
   padding-inline: clamp(1.25rem, 4vw, 3rem);
 }
@@ -74,88 +72,101 @@ img, video, iframe {
 .site-header a {
   display: inline-block;
   padding-block: 0.4rem;
-  color: var(--ink);
+  color: var(--muted);
   text-decoration: none;
 }
 .site-header a:hover { color: var(--blue); text-decoration: underline; }
-.home { font-family: var(--display); font-weight: 600; }
-nav { display: flex; flex-wrap: wrap; order: 1; width: 100%; gap: 0 clamp(0.9rem, 2.5vw, 2rem); }
+.site-header .home { color: var(--navy); font-weight: 700; }
 .site-header .lang { color: var(--blue); text-decoration: underline; }
+nav { display: flex; flex-wrap: wrap; order: 1; width: 100%; font-size: 0.9375rem; gap: 0 clamp(0.8rem, 2.5vw, 1.75rem); }
 
 /* Intro */
-.hero-text { padding-block: clamp(1.5rem, 5vh, 4rem) clamp(1.75rem, 4vh, 3rem); }
-h1 { font-size: clamp(2.35rem, 7.6vw, 6.25rem); line-height: 1; letter-spacing: -0.02em; }
+.hero-text { padding-top: clamp(1.5rem, 5vh, 3.5rem); }
+.hero-text::after { content: ""; display: block; height: 3px; margin-top: 1.75rem; background: var(--navy); }
+h1 { font-size: clamp(1.65rem, 5.2vw, 3.5rem); line-height: 1.1; }
 h1 span { white-space: nowrap; }
-.hero-text p {
-  max-width: 38rem;
-  margin-top: 1.25rem;
-  font-size: clamp(1.125rem, 1.7vw, 1.375rem);
-  line-height: 1.45;
+.role {
+  margin-top: 0.6rem;
+  color: var(--blue);
+  font-size: clamp(0.9375rem, 1.9vw, 1.25rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+  text-transform: uppercase;
 }
-.guide canvas { display: block; width: 100%; height: clamp(240px, 42vh, 440px); }
+.intro { max-width: 40rem; margin-top: 0.9rem; font-size: 1.125rem; }
+.guide { padding-top: 1.75rem; }
+.guide canvas { display: block; width: 100%; height: clamp(220px, 36vh, 340px); }
 .guide figcaption {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: start;
   gap: 0.75rem 2rem;
-  padding-top: 1rem;
+  padding-top: 0.9rem;
   color: var(--muted);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
 }
-.guide figcaption span { max-width: 40rem; }
+.guide figcaption span { max-width: 38rem; }
 .guide button {
   padding: 0.4rem 0.8rem;
-  border: 1px solid var(--muted);
+  border: 1px solid var(--line);
   border-radius: 3px;
   background: none;
-  color: var(--ink);
+  color: var(--blue);
   font: inherit;
   cursor: pointer;
 }
-.guide button:hover { border-color: var(--blue); color: var(--blue); }
+.guide button:hover { border-color: var(--blue); }
 
 /* Sections */
-.section { padding-top: clamp(4.5rem, 10vw, 8rem); }
+.section { padding-top: clamp(3.5rem, 7vw, 5.5rem); }
 .where { color: var(--muted); font-size: 0.9375rem; }
+.where b, .entries .where { color: var(--blue); font-weight: 700; }
 
 /* Projects */
-#projects h2 { margin-bottom: 2rem; }
-.project p { max-width: 34rem; margin-top: 0.5rem; }
-/* Text first, photo below. The auto margin lines up photos that sit side by side. */
-.project { display: flex; flex-direction: column; }
-.project :is(img, video, iframe) { margin-top: auto; }
-.project .where { margin-bottom: 1.25rem; }
+.project p { max-width: 40rem; margin-top: 0.5rem; }
+.project .where { margin-top: 0.2rem; }
+.project :is(img, video, iframe) { margin-top: 1.1rem; }
+.specs { margin-top: 0.9rem; font-size: 0.9375rem; }
+.specs div { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; }
+.specs div + div { margin-top: 0.25rem; }
+.specs dt { color: var(--navy); font-weight: 700; }
 .lead img { aspect-ratio: 16 / 9; }
-.lead h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
-.project-grid {
+.lead h3 { font-size: 1.375rem; }
+/* Every project spans five rows (name, company, text, photo, details),
+   so these line up between neighbours. */
+.project-grid { display: grid; column-gap: clamp(1.5rem, 3vw, 2.5rem); }
+.project-grid .project {
   display: grid;
-  gap: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 3vw, 2.5rem);
-  margin-top: clamp(2.5rem, 5vw, 4rem);
+  grid-row: span 5;
+  grid-template-rows: subgrid;
+  align-content: start;
+  margin-top: clamp(2.5rem, 5vw, 3.5rem);
 }
 .project-grid :is(img, video, iframe) { aspect-ratio: 3 / 2; }
 
-/* Experience, education, skills */
-.split { display: grid; gap: 2rem; }
-.entries li { display: grid; gap: 0.25rem 2rem; }
-.entries li + li { margin-top: 2.25rem; }
-.entries div > p { max-width: 38rem; margin-top: 0.3rem; }
-.dates { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.skills div { display: grid; gap: 0.1rem 2rem; padding-block: 0.9rem; border-top: 1px solid var(--line); }
-.skills div:last-child { border-bottom: 1px solid var(--line); }
-.skills dt { font-weight: 600; }
+/* Education and experience */
+.entries li { display: grid; gap: 0.2rem 2rem; }
+.entries li + li { margin-top: 1.9rem; }
+.entries div > p { max-width: 44rem; margin-top: 0.35rem; }
+.entries div > .where { margin-top: 0.15rem; }
+.dates { color: var(--muted); font-size: 0.9375rem; }
 
-footer { padding-block: clamp(4.5rem, 10vw, 8rem) 1.5rem; color: var(--muted); font-size: 0.9375rem; }
+/* Skills */
+.skills div { display: grid; border-bottom: 1px solid var(--hairline); }
+.skills dt { padding: 0.7rem 0.75rem; background: var(--tint); color: var(--navy); font-weight: 700; }
+.skills dd { padding: 0.7rem 0.75rem; }
+
+footer { margin-top: clamp(3.5rem, 7vw, 5.5rem); padding-bottom: 1.5rem; color: var(--muted); font-size: 0.875rem; }
+footer::before { content: ""; display: block; height: 1px; margin-bottom: 1rem; background: var(--hairline); }
 
 @media (min-width: 44rem) {
-  nav { order: 0; width: auto; margin-left: auto; }
+  nav { order: 0; width: auto; margin-left: auto; font-size: inherit; }
   .project-grid { grid-template-columns: 1fr 1fr; }
-  .entries li { grid-template-columns: 10rem 1fr; }
-  .skills div { grid-template-columns: 13rem 1fr; }
-}
-
-@media (min-width: 64rem) {
-  .split { grid-template-columns: 1fr 3fr; }
+  .entries li { grid-template-columns: 1fr auto; }
+  .entries .dates { order: 1; padding-top: 0.1rem; white-space: nowrap; }
+  .skills div { grid-template-columns: 2fr 3fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

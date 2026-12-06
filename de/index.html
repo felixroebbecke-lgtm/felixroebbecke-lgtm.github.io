@@ -26,6 +26,7 @@
     <a class="home" href="#top">Felix S-R</a>
     <nav aria-label="Hauptnavigation">
       <a href="#projects">Projekte</a>
+      <a href="#education">Ausbildung</a>
       <a href="#experience">Erfahrung</a>
       <a href="#skills">Kenntnisse</a>
     </nav>
@@ -38,13 +39,14 @@
     <section class="hero" id="top">
       <div class="wrap hero-text">
         <h1>Felix <span>Schulze-Röbbecke</span></h1>
-        <p>HF-Systemingenieur. Ich entwerfe, simuliere und teste Radar-Frontends, Antennen und Gap-Waveguide-Komponenten für Millimeterwellen.</p>
+        <p class="role">HF-Systemingenieur | M.Eng. Elektrotechnik</p>
+        <p class="intro">Ich entwerfe, simuliere und teste Radar-Frontends, Antennen und Gap-Waveguide-Komponenten für Millimeterwellen.</p>
       </div>
 
       <!-- Animated drawing, made by assets/waveguide.js -->
-      <figure class="guide">
+      <figure class="guide wrap">
         <canvas id="waveguide" role="img" aria-label="Animierte Zeichnung einer Welle, die durch eine Rille zwischen Metallstiften läuft und von einer Hornantenne abgestrahlt wird."></canvas>
-        <figcaption class="wrap">
+        <figcaption>
           <span>In einem Gap Waveguide halten Reihen von Metallstiften die Welle in der Rille. Hier tritt sie durch eine Hornantenne aus. Illustration, keine Simulationsdaten.</span>
           <button type="button" id="wave-toggle" data-pause="Animation anhalten" data-play="Animation abspielen" hidden>Animation anhalten</button>
         </figcaption>
@@ -61,42 +63,58 @@
       <article class="project lead">
         <div>
           <h3>60-GHz-Radar-Frontend in Gap-Waveguide-Technologie</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>In meiner Masterarbeit habe ich die Gap-Waveguide-Technologie untersucht und dafür ein vollständiges 60-GHz-Radar-Frontend entwickelt und getestet.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
         </div>
         <!-- PHOTO: replace assets/images/radar-frontend-60ghz.jpg -->
         <img src="../assets/images/radar-frontend-60ghz.jpg" alt="Foto folgt: 60-GHz-Radar-Frontend" width="1600" height="900">
+        <dl class="specs">
+          <div><dt>Technologie</dt><dd>Gap Waveguide, 60 GHz (V-Band), Radar-Frontend</dd></div>
+          <div><dt>Methoden</dt><dd>Systementwicklung, Test</dd></div>
+        </dl>
       </article>
 
       <div class="project-grid">
         <article class="project">
           <h3>3D-gedruckte Drehkupplung</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>Eine neuartige Hohlleiter-Drehkupplung mit Modenwandler vom TE<sub>10</sub>-Mode im Rechteckhohlleiter zum TM<sub>01</sub>-Mode im Rundhohlleiter, entwickelt und getestet in Gap-Waveguide-Technologie.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
           <!-- PHOTO: replace assets/images/rotary-joint.jpg -->
           <img src="../assets/images/rotary-joint.jpg" alt="Foto folgt: 3D-gedruckte Drehkupplung" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Gap Waveguide, 3D-Druck, Modenwandlung von TE<sub>10</sub> zu TM<sub>01</sub></dd></div>
+            <div><dt>Methoden</dt><dd>Komponentenentwurf, Test</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>90-GHz-Hornantennen-Array</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>Ein leistungsfähiges Hornantennen-Array, entwickelt und getestet für ein Radarsystem zur Drohnendetektion.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
           <!-- PHOTO: replace assets/images/horn-array-90ghz.jpg -->
           <img src="../assets/images/horn-array-90ghz.jpg" alt="Foto folgt: 90-GHz-Hornantennen-Array" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Hornantennen-Array, 90 GHz (W-Band), Radar zur Drohnendetektion</dd></div>
+            <div><dt>Methoden</dt><dd>Antennenentwicklung, Test</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>Übergang von Koplanarleitung auf Groove Gap Waveguide</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>Ein 3D-gedruckter Übergang zwischen beiden Leitungstypen, entworfen und messtechnisch charakterisiert.</p>
-          <p class="where">Fraunhofer FHR, 2021 – 2026</p>
           <!-- PHOTO: replace assets/images/waveguide-transition.jpg -->
           <img src="../assets/images/waveguide-transition.jpg" alt="Foto folgt: Übergang von Koplanarleitung auf Groove Gap Waveguide" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Koplanarleitung, Groove Gap Waveguide, 3D-Druck</dd></div>
+            <div><dt>Methoden</dt><dd>Entwurf des Übergangs, Charakterisierung</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>Drohnengesteuertes Antennen-Testsystem</h3>
+          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Deutschland</p>
           <p>Eine Drohne mit GPS-Korrekturdaten, mit der die Leistung von Peilantennen gemessen wird.</p>
-          <p class="where">Schönhofer Sales and Engineering, 2018 – 2020</p>
           <!-- VIDEO: when the video is ready, delete the <img> line below and use ONE of these:
 
                A) YouTube. Replace VIDEO_ID:
@@ -106,61 +124,102 @@
                <video controls preload="none" poster="../assets/images/drone-antenna-test.jpg"><source src="../assets/videos/drone-antenna-test.mp4" type="video/mp4"></video>
           -->
           <img src="../assets/images/drone-antenna-test.jpg" alt="Video folgt: drohnengesteuerter Antennentest" width="1600" height="1067" loading="lazy">
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Drohne, GPS-Korrekturdaten, Peilantennen</dd></div>
+            <div><dt>Methoden</dt><dd>Entwicklung des Testsystems, Antennenmessung</dd></div>
+          </dl>
         </article>
 
         <!-- These two have no picture yet. To add one, copy an <img> line from above. -->
         <article class="project">
           <h3>Software Defined Radio gegen Störsender</h3>
+          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Deutschland</p>
           <p>In meiner Bachelorarbeit habe ich ein Software-Defined-Radio-System für KI-Algorithmen entwickelt, die Funksysteme widerstandsfähiger gegen Störsender machen.</p>
-          <p class="where">Schönhofer Sales and Engineering, 2018 – 2020</p>
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Software Defined Radio, KI-Algorithmen, Störfestigkeit</dd></div>
+            <div><dt>Methoden</dt><dd>Entwicklung des Funksystems</dd></div>
+          </dl>
         </article>
 
         <article class="project">
           <h3>Am Körper getragene Funksensoren</h3>
+          <p class="where"><b>Griffith University</b> | 2017 – 2018 | Brisbane, Australien</p>
           <p>Sensornetzwerke zur Bewegungserkennung mit eigens entworfenen Antennen mit parasitären Elementen und speziellen Textilien.</p>
-          <p class="where">Griffith University, Brisbane, 2017 – 2018</p>
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Funksensornetzwerke, Antennen mit parasitären Elementen, spezielle Textilien</dd></div>
+            <div><dt>Methoden</dt><dd>Antennenentwurf, Bewegungserkennung</dd></div>
+          </dl>
         </article>
       </div>
     </section>
 
+    <!-- ============ EDUCATION ============ -->
+    <section class="wrap section" id="education">
+      <h2>Ausbildung</h2>
+      <ol class="entries">
+        <li>
+          <p class="dates">03.2020 – 09.2026 | Sankt Augustin, Deutschland</p>
+          <div>
+            <h3>M.Eng. Electronic System Development</h3>
+            <p class="where">Hochschule Bonn-Rhein-Sieg</p>
+            <p>Schwerpunkt Hochfrequenzsysteme, Radartechnik und Simulation von HF-Frontends. Gewähltes Mitglied der Fachschaft und gewählter internationaler Tutor für die Wohnheime des Studierendenwerks Bonn.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">09.2016 – 09.2020 | Sankt Augustin, Deutschland</p>
+          <div>
+            <h3>B.Eng. Elektrotechnik</h3>
+            <p class="where">Hochschule Bonn-Rhein-Sieg</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">02.2014 – 02.2016 | Hennef, Deutschland</p>
+          <div>
+            <h3>Berufliche Bildung, Fachhochschulreife</h3>
+            <p class="where">Carl-Reuther-Berufskolleg</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
     <!-- ============ EXPERIENCE ============ -->
-    <section class="wrap section split" id="experience">
+    <section class="wrap section" id="experience">
       <h2>Erfahrung</h2>
       <ol class="entries">
         <li>
-          <p class="dates">03.2021 – 07.2026</p>
+          <p class="dates">03.2021 – 07.2026 | Bonn, Deutschland</p>
           <div>
             <h3>Studentische Hilfskraft, Frontend-Design und Simulation</h3>
-            <p class="where">Fraunhofer-Institut für Hochfrequenzphysik und Radartechnik FHR, Bonn</p>
+            <p class="where">Fraunhofer-Institut für Hochfrequenzphysik und Radartechnik FHR</p>
             <p>Gap-Waveguide-Komponenten, Antennen und Radar-Frontends vom Entwurf bis zur Messung, einschließlich MMIC-Montage.</p>
           </div>
         </li>
         <li>
-          <p class="dates">06.2018 – 03.2020</p>
+          <p class="dates">06.2018 – 03.2020 | Siegburg, Deutschland</p>
           <div>
             <h3>Werkstudent, Funkkommunikation</h3>
-            <p class="where">Schönhofer Sales and Engineering GmbH, Siegburg</p>
+            <p class="where">Schönhofer Sales and Engineering GmbH</p>
             <p>Software Defined Radio und Antennenmesstechnik.</p>
           </div>
         </li>
         <li>
-          <p class="dates">08.2017 – 03.2018</p>
+          <p class="dates">08.2017 – 03.2018 | Brisbane, Australien</p>
           <div>
             <h3>Forschungspraktikant</h3>
-            <p class="where">Griffith University Research Centre for Wireless Monitoring &amp; Application, Brisbane</p>
+            <p class="where">Griffith University Research Centre for Wireless Monitoring &amp; Application</p>
             <p>Am Körper getragene Funksensornetzwerke und Antennenentwurf.</p>
           </div>
         </li>
         <li>
-          <p class="dates">02.2016 – 09.2016</p>
+          <p class="dates">02.2016 – 09.2016 | Windeck, Deutschland</p>
           <div>
             <h3>Praktikant Elektrotechnik, Industrietechnik</h3>
-            <p class="where">WMV Apparatebau GmbH, Windeck</p>
+            <p class="where">WMV Apparatebau GmbH</p>
             <p>Industrieautomation, Schaltschränke, Verdrahtung und elektrische Fehlersuche.</p>
           </div>
         </li>
         <li>
-          <p class="dates">10.2012 – 03.2014</p>
+          <p class="dates">10.2012 – 03.2014 | Bonn, Deutschland</p>
           <div>
             <h3>Freiwilliges Soziales Jahr (FSJ)</h3>
             <p class="where">Deutsches Rotes Kreuz / Universitätsklinikum Bonn</p>
@@ -169,37 +228,8 @@
       </ol>
     </section>
 
-    <!-- ============ EDUCATION ============ -->
-    <section class="wrap section split" id="education">
-      <h2>Ausbildung</h2>
-      <ol class="entries">
-        <li>
-          <p class="dates">03.2020 – 09.2026</p>
-          <div>
-            <h3>M.Eng. Electronic System Development</h3>
-            <p class="where">Hochschule Bonn-Rhein-Sieg</p>
-            <p>Schwerpunkt Hochfrequenzsysteme, Radartechnik und Simulation von HF-Frontends. Gewähltes Mitglied der Fachschaft und gewählter internationaler Tutor für die Wohnheime des Studierendenwerks Bonn.</p>
-          </div>
-        </li>
-        <li>
-          <p class="dates">09.2016 – 09.2020</p>
-          <div>
-            <h3>B.Eng. Elektrotechnik</h3>
-            <p class="where">Hochschule Bonn-Rhein-Sieg</p>
-          </div>
-        </li>
-        <li>
-          <p class="dates">02.2014 – 02.2016</p>
-          <div>
-            <h3>Berufliche Bildung, Fachhochschulreife</h3>
-            <p class="where">Carl-Reuther-Berufskolleg, Hennef</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
     <!-- ============ SKILLS ============ -->
-    <section class="wrap section split" id="skills">
+    <section class="wrap section" id="skills">
       <h2>Kenntnisse</h2>
       <dl class="skills">
         <div><dt>HF und Hardware</dt><dd>Elektromagnetische Bandlückenstrukturen (EBG), mmWave-Antennen und Radar-Frontends, Software-Defined-Radio-Systeme</dd></div>

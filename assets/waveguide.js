@@ -5,9 +5,9 @@
   const button = document.getElementById("wave-toggle");
   const ctx = canvas.getContext("2d");
 
-  const GROUND = [238, 240, 240];
-  const RED = [214, 48, 29];
-  const BLUE = [23, 70, 199];
+  const GROUND = [255, 255, 255];
+  const CREST = [30, 64, 175];     // the CV's blue
+  const TROUGH = [130, 165, 228];  // a lighter tone of it
   const CELL = 3;                 // size of one field sample in CSS pixels
   const SPEED = 2.4;              // radians per second
   const FLARE = 0.42;             // half opening angle of the horn, radians
@@ -97,11 +97,11 @@
       for (let x = pitch / 2; x < aperture; x += pitch) {
         if (sample(x, y).edge < size * 0.5) continue;
         const left = x - size / 2, top = y - size / 2;
-        p.fillStyle = "#8c9699";
+        p.fillStyle = "#94a3b8";
         p.fillRect(left + 1.5, top + 1.5, size, size);
-        p.fillStyle = "#c5cbcc";
+        p.fillStyle = "#cbd5e1";
         p.fillRect(left, top, size, size);
-        p.fillStyle = "#f7f9f9";
+        p.fillStyle = "#f8fafc";
         p.fillRect(left, top, size, 1);
         p.fillRect(left, top, 1, size);
       }
@@ -112,7 +112,7 @@
     const px = image.data;
     for (let n = 0; n < amp.length; n++) {
       const v = amp[n] * Math.cos(phase[n] - time * SPEED);
-      const to = v > 0 ? RED : BLUE;
+      const to = v > 0 ? CREST : TROUGH;
       const m = Math.abs(v);
       const o = n * 4;
       px[o] = GROUND[0] + (to[0] - GROUND[0]) * m;
