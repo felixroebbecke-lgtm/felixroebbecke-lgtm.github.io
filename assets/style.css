@@ -122,7 +122,10 @@ h1 span { white-space: nowrap; }
 /* Projects */
 #projects h2 { margin-bottom: 2rem; }
 .project p { max-width: 34rem; margin-top: 0.5rem; }
-.lead { display: grid; gap: 1.5rem; }
+/* Text first, photo below. The auto margin lines up photos that sit side by side. */
+.project { display: flex; flex-direction: column; }
+.project :is(img, video, iframe) { margin-top: auto; }
+.project .where { margin-bottom: 1.25rem; }
 .lead img { aspect-ratio: 16 / 9; }
 .lead h3 { font-size: clamp(1.6rem, 2.6vw, 2.1rem); }
 .project-grid {
@@ -130,7 +133,7 @@ h1 span { white-space: nowrap; }
   gap: clamp(2.5rem, 5vw, 4rem) clamp(1.5rem, 3vw, 2.5rem);
   margin-top: clamp(2.5rem, 5vw, 4rem);
 }
-.project-grid :is(img, video, iframe) { aspect-ratio: 3 / 2; margin-bottom: 1.1rem; }
+.project-grid :is(img, video, iframe) { aspect-ratio: 3 / 2; }
 
 /* Experience, education, skills */
 .split { display: grid; gap: 2rem; }
@@ -147,9 +150,6 @@ footer { padding-block: clamp(4.5rem, 10vw, 8rem) 1.5rem; color: var(--muted); f
 @media (min-width: 44rem) {
   nav { order: 0; width: auto; margin-left: auto; }
   .project-grid { grid-template-columns: 1fr 1fr; }
-  .lead > div { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; }
-  .lead h3 { grid-row: span 2; }
-  .lead p:first-of-type { margin-top: 0; }
   .entries li { grid-template-columns: 10rem 1fr; }
   .skills div { grid-template-columns: 13rem 1fr; }
 }
