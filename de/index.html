@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<!-- GERMAN VERSION. The English version is ../index.html.
+     Text changes have to be made in both files. Photos are shared. -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felix Schulze-Röbbecke, HF-Systemingenieur</title>
+  <meta name="description" content="Felix Schulze-Röbbecke ist HF-Systemingenieur mit Schwerpunkt auf Millimeterwellen-Radar-Frontends, Antennen und Gap-Waveguide-Technologie.">
+  <meta property="og:title" content="Felix Schulze-Röbbecke, HF-Systemingenieur">
+  <meta property="og:description" content="Millimeterwellen-Radar-Frontends, Antennen und Gap-Waveguide-Technologie.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://felixroebbecke-lgtm.github.io/de/">
+  <link rel="alternate" hreflang="en" href="https://felixroebbecke-lgtm.github.io/">
+  <link rel="alternate" hreflang="de" href="https://felixroebbecke-lgtm.github.io/de/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/waveguide.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <header class="site-header wrap">
+    <a class="home" href="#top">Felix S-R</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#projects">Projekte</a>
+      <a href="#experience">Erfahrung</a>
+      <a href="#skills">Kenntnisse</a>
+    </nav>
+    <a class="lang" href="../" hreflang="en" lang="en">English</a>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ INTRO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero-text">
+        <h1>Felix <span>Schulze-Röbbecke</span></h1>
+        <p>HF-Systemingenieur. Ich entwerfe, simuliere und teste Radar-Frontends, Antennen und Gap-Waveguide-Komponenten für Millimeterwellen.</p>
+      </div>
+
+      <!-- Animated drawing, made by assets/waveguide.js -->
+      <figure class="guide">
+        <canvas id="waveguide" role="img" aria-label="Animierte Zeichnung einer Welle, die durch eine Rille zwischen Metallstiften läuft und von einer Hornantenne abgestrahlt wird."></canvas>
+        <figcaption class="wrap">
+          <span>In einem Gap Waveguide halten Reihen von Metallstiften die Welle in der Rille. Hier tritt sie durch eine Hornantenne aus. Illustration, keine Simulationsdaten.</span>
+          <button type="button" id="wave-toggle" data-pause="Animation anhalten" data-play="Animation abspielen" hidden>Animation anhalten</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ PROJECTS ============
+         Pictures are shared with the English page: see the comments in ../index.html.
+         After replacing a photo, update the alt text here too.
+    -->
+    <section class="wrap section" id="projects">
+      <h2>Projekte</h2>
+
+      <article class="project lead">
+        <!-- PHOTO: replace assets/images/radar-frontend-60ghz.jpg -->
+        <img src="../assets/images/radar-frontend-60ghz.jpg" alt="Foto folgt: 60-GHz-Radar-Frontend" width="1600" height="900">
+        <div>
+          <h3>60-GHz-Radar-Frontend in Gap-Waveguide-Technologie</h3>
+          <p>In meiner Masterarbeit habe ich die Gap-Waveguide-Technologie untersucht und dafür ein vollständiges 60-GHz-Radar-Frontend entwickelt und getestet.</p>
+          <p class="where">Masterarbeit, Fraunhofer FHR</p>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project">
+          <!-- PHOTO: replace assets/images/rotary-joint.jpg -->
+          <img src="../assets/images/rotary-joint.jpg" alt="Foto folgt: 3D-gedruckte Drehkupplung" width="1600" height="1067" loading="lazy">
+          <h3>3D-gedruckte Drehkupplung</h3>
+          <p>Eine neuartige Hohlleiter-Drehkupplung mit Modenwandler vom TE<sub>10</sub>-Mode im Rechteckhohlleiter zum TM<sub>01</sub>-Mode im Rundhohlleiter, entwickelt und getestet in Gap-Waveguide-Technologie.</p>
+          <p class="where">Fraunhofer FHR</p>
+        </article>
+
+        <article class="project">
+          <!-- PHOTO: replace assets/images/horn-array-90ghz.jpg -->
+          <img src="../assets/images/horn-array-90ghz.jpg" alt="Foto folgt: 90-GHz-Hornantennen-Array" width="1600" height="1067" loading="lazy">
+          <h3>90-GHz-Hornantennen-Array</h3>
+          <p>Ein leistungsfähiges Hornantennen-Array, entwickelt und getestet für ein Radarsystem zur Drohnendetektion.</p>
+          <p class="where">Fraunhofer FHR</p>
+        </article>
+
+        <article class="project">
+          <!-- PHOTO: replace assets/images/waveguide-transition.jpg -->
+          <img src="../assets/images/waveguide-transition.jpg" alt="Foto folgt: Übergang von Koplanarleitung auf Groove Gap Waveguide" width="1600" height="1067" loading="lazy">
+          <h3>Übergang von Koplanarleitung auf Groove Gap Waveguide</h3>
+          <p>Ein 3D-gedruckter Übergang zwischen beiden Leitungstypen, entworfen und messtechnisch charakterisiert.</p>
+          <p class="where">Fraunhofer FHR</p>
+        </article>
+
+        <article class="project">
+          <!-- VIDEO: when the video is ready, delete the <img> line below and use ONE of these:
+
+               A) YouTube. Replace VIDEO_ID:
+               <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Drohnengesteuerter Antennentest" loading="lazy" allowfullscreen></iframe>
+
+               B) Short clip saved as assets/videos/drone-antenna-test.mp4:
+               <video controls preload="none" poster="../assets/images/drone-antenna-test.jpg"><source src="../assets/videos/drone-antenna-test.mp4" type="video/mp4"></video>
+          -->
+          <img src="../assets/images/drone-antenna-test.jpg" alt="Video folgt: drohnengesteuerter Antennentest" width="1600" height="1067" loading="lazy">
+          <h3>Drohnengesteuertes Antennen-Testsystem</h3>
+          <p>Eine Drohne mit GPS-Korrekturdaten, mit der die Leistung von Peilantennen gemessen wird.</p>
+          <p class="where">Schönhofer Sales and Engineering</p>
+        </article>
+
+        <!-- These two have no picture yet. To add one, copy an <img> line from above. -->
+        <article class="project">
+          <h3>Software Defined Radio gegen Störsender</h3>
+          <p>Ein Software-Defined-Radio-System für KI-Algorithmen, die Funksysteme widerstandsfähiger gegen Störsender machen.</p>
+          <p class="where">Bachelorarbeit, Schönhofer Sales and Engineering</p>
+        </article>
+
+        <article class="project">
+          <h3>Am Körper getragene Funksensoren</h3>
+          <p>Sensornetzwerke zur Bewegungserkennung mit eigens entworfenen Antennen mit parasitären Elementen und speziellen Textilien.</p>
+          <p class="where">Griffith University, Brisbane</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="wrap section split" id="experience">
+      <h2>Erfahrung</h2>
+      <ol class="entries">
+        <li>
+          <p class="dates">03.2021 – 07.2026</p>
+          <div>
+            <h3>Studentische Hilfskraft, Frontend-Design und Simulation</h3>
+            <p class="where">Fraunhofer-Institut für Hochfrequenzphysik und Radartechnik FHR, Bonn</p>
+            <p>Gap-Waveguide-Komponenten, Antennen und Radar-Frontends vom Entwurf bis zur Messung, einschließlich MMIC-Montage.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">06.2018 – 03.2020</p>
+          <div>
+            <h3>Werkstudent, Funkkommunikation</h3>
+            <p class="where">Schönhofer Sales and Engineering GmbH, Siegburg</p>
+            <p>Software Defined Radio und Antennenmesstechnik.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">08.2017 – 03.2018</p>
+          <div>
+            <h3>Forschungspraktikant</h3>
+            <p class="where">Griffith University Research Centre for Wireless Monitoring &amp; Application, Brisbane</p>
+            <p>Am Körper getragene Funksensornetzwerke und Antennenentwurf.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">02.2016 – 09.2016</p>
+          <div>
+            <h3>Praktikant Elektrotechnik, Industrietechnik</h3>
+            <p class="where">WMV Apparatebau GmbH, Windeck</p>
+            <p>Industrieautomation, Schaltschränke, Verdrahtung und elektrische Fehlersuche.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">10.2012 – 03.2014</p>
+          <div>
+            <h3>Freiwilliges Soziales Jahr (FSJ)</h3>
+            <p class="where">Deutsches Rotes Kreuz / Universitätsklinikum Bonn</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="wrap section split" id="education">
+      <h2>Ausbildung</h2>
+      <ol class="entries">
+        <li>
+          <p class="dates">03.2020 – 09.2026</p>
+          <div>
+            <h3>M.Eng. Electronic System Development</h3>
+            <p class="where">Hochschule Bonn-Rhein-Sieg</p>
+            <p>Schwerpunkt Hochfrequenzsysteme, Radartechnik und Simulation von HF-Frontends. Gewähltes Mitglied der Fachschaft und gewählter internationaler Tutor für die Wohnheime des Studierendenwerks Bonn.</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">09.2016 – 09.2020</p>
+          <div>
+            <h3>B.Eng. Elektrotechnik</h3>
+            <p class="where">Hochschule Bonn-Rhein-Sieg</p>
+          </div>
+        </li>
+        <li>
+          <p class="dates">02.2014 – 02.2016</p>
+          <div>
+            <h3>Berufliche Bildung, Fachhochschulreife</h3>
+            <p class="where">Carl-Reuther-Berufskolleg, Hennef</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="wrap section split" id="skills">
+      <h2>Kenntnisse</h2>
+      <dl class="skills">
+        <div><dt>HF und Hardware</dt><dd>Elektromagnetische Bandlückenstrukturen (EBG), mmWave-Antennen und Radar-Frontends, Software-Defined-Radio-Systeme</dd></div>
+        <div><dt>Simulation und Entwurf</dt><dd>CST Studio Suite, HFSS, Altium Designer, MATLAB</dd></div>
+        <div><dt>Programmierung</dt><dd>Python, C, LabVIEW, GNU Radio</dd></div>
+        <div><dt>Sprachen</dt><dd>Deutsch (Muttersprache), Englisch (C1), Französisch (A1)</dd></div>
+        <div><dt>Staatsbürgerschaft</dt><dd>Deutsch und schweizerisch, Arbeit in beiden Ländern möglich</dd></div>
+      </dl>
+    </section>
+
+    <!-- There is no contact section on purpose: email, phone, address and portrait
+         are not public. A LinkedIn link could go here later. -->
+  </main>
+
+  <footer class="wrap">© Felix Schulze-Röbbecke</footer>
+</body>
+</html>
