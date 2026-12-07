@@ -18,7 +18,7 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 | File | Shows | Shape |
 |---|---|---|
 | `gap-waveguide-field.png` | Simulated field in the gap waveguide | any |
-| `gap-waveguide-microscope.jpg` | Pins under the microscope | 4:3 |
+| `gap-waveguide-microscope.jpg` | Pins under the microscope, sizes blurred | 4:3 |
 | `rotary-joint.jpg` | Rotary joint with mode converter | 3:2 |
 | `mmic-transition.png` | Collage of the MMIC transition: models, S-parameters, field plots | any |
 | `antenna-concept-v-band.png` | V-band antenna concept with radiation patterns | 3:2 |
@@ -45,5 +45,5 @@ GitHub rejects files over 100 MB; keep clips under about 25 MB.
 
 This repository is public, including its history. Do not add a portrait, email address, phone number,
 street address or the CV PDF, and only publish lab or work photos the employer has cleared.
-Cover all serial numbers, part numbers and QR codes in photos **before** uploading them.
+Cover all serial numbers, part numbers, QR codes and measured sizes in photos **before** uploading them.
 Of the Schönhofer projects, only the drone test system has photos. The other two stay text only.

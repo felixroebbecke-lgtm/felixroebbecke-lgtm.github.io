@@ -50,7 +50,7 @@ There are no grey placeholders left. More pictures are optional. Please make sur
 Please check these pictures:
 
 - Ku-band: the field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project?
-- Ku-band: the microscope picture shows pin sizes (665 µm diameter, 1225 µm spacing). Do the pins belong to this project, and may the sizes be public?
+- Ku-band: do the pins in the microscope picture belong to this project?
 - mmWave MMIC mounting: is the collage described correctly, with a bond wire at the top and the stepped coplanar transition below it? Your CV still says "W-band" for this project.
 - V-band: does the antenna concept belong to the drone detection radar?
 
