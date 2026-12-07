@@ -10,9 +10,9 @@ Felix, your website is live in [English](https://felixroebbecke-lgtm.github.io/)
 
 | No. | Question | On the website now | Suggestion | Your answer |
 | --- | --- | --- | --- | --- |
-| 1 | Which degree goes in the headline? | "M.Eng. Electrical Engineering", as at the top of your CV. The Education section says "Electronic System Development". | Use the name on your degree certificate in both places, and in the CV. | |
-| 2 | Should the rotary joint be its own project? | It has its own entry and is also mentioned in the master's thesis project. | Keep it separate, so it can have its own photo. | |
-| 3 | How can visitors contact you? | There is no contact option. | Add a link to your LinkedIn profile, if you have one. Your email stays private. | |
+| 1 | Which degree goes in the headline? | "M.Eng. Electrical Engineering", as at the top of your CV. The Education section says "Electronic System Development". | Use the name on your degree certificate in both places, and in the CV. |"Electronic System Development" should be used at the top |
+| 2 | Should the rotary joint be its own project? | It has its own entry and is also mentioned in the master's thesis project. | Keep it separate, so it can have its own photo. | It is not separate, it is one component of the frontend |
+| 3 | How can visitors contact you? | There is no contact option. | Add a link to your LinkedIn profile, if you have one. Your email stays private. | Leave it as is, no contact on the website for now |
 
 ## Wording to check
 
@@ -20,14 +20,14 @@ Your CV is in English, so the German text is a translation. These are the terms 
 
 | English | German on the website | OK, or your correction |
 | --- | --- | --- |
-| Graduate Research Assistant | Wissenschaftliche Hilfskraft | |
-| Working Student, RF Communications | Werkstudent, Funkkommunikation | |
-| Electronics Technician Intern, Industrial Engineering | Praktikant Elektrotechnik, Industrietechnik | |
-| Rotary joint with mode converter | Drehkupplung mit Modenwandler | |
-| Drone fence | Drohnenzaun | |
-| Direction-seeking antenna array | Peilantennen-Array | |
-| Dual-fed resonant slotted waveguide antenna array | Zweifach gespeistes, resonantes Schlitzhohlleiter-Antennenarray | |
-| Coplanar waveguide transition | Koplanarleitungs-Übergang | |
+| Graduate Research Assistant | Wissenschaftliche Hilfskraft | OK |
+| Working Student, RF Communications | Werkstudent, Funkkommunikation | Werkstudent, RF Communications |
+| Electronics Technician Intern, Industrial Engineering | Praktikant Elektrotechnik, Industrietechnik | Praktikant Elektrotechnik, Betriebstechnik |
+| Rotary joint with mode converter | Drehkupplung mit Modenwandler | Rotary joint mit mode converter |
+| Drone fence | Drohnenzaun | OK |
+| Direction-seeking antenna array | Peilantennen-Array | OK |
+| Dual-fed resonant slotted waveguide antenna array | Zweifach gespeistes, resonantes Schlitzhohlleiter-Antennenarray | Dual-fed resonant slotted waveguide antenna array  |
+| Coplanar waveguide transition | Koplanarleitungs-Übergang | OK |
 
 Three things on the website are not word for word from your CV:
 
