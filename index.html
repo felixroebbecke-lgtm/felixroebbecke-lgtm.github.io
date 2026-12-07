@@ -54,10 +54,9 @@
     </section>
 
     <!-- ============ PROJECTS ============
-         Pictures marked PHOTO below are TEMPORARY files in assets/images/.
-         To add a real photo, save it over the temp file with the SAME NAME.
-         Nothing else needs to change, except the alt text here and in
-         de/index.html, which should describe what the real photo shows.
+         Pictures are in assets/images/. To replace one, save the new picture over the
+         old file with the SAME NAME, then update the alt text and caption here and in
+         de/index.html.
 
          The lines below each photo are in <dl class="specs">. To add the software used,
          copy a row, for example: <div><dt>Tools</dt><dd>CST Studio Suite</dd></div>
@@ -101,25 +100,33 @@
         </article>
 
         <article class="project">
-          <h3>W-band MMIC mounting concept</h3>
-          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
-          <p>A concept for mounting MMICs onto PCBs using a coplanar waveguide transition. It can be cascaded for ultra-compact chip dimensions.</p>
-          <img src="assets/images/mmic-mounting-w-band.png" alt="Simulation model of a transition with a stepped coplanar line. An arrow shows where the two parts meet." width="696" height="464" loading="lazy">
-          <dl class="specs">
-            <div><dt>Technology</dt><dd>W-band, MMIC, PCB, coplanar waveguide transition</dd></div>
-            <div><dt>Methods</dt><dd>Mounting concept, transition design</dd></div>
-          </dl>
-        </article>
-
-        <article class="project">
           <h3>V-band frontend for drone detection</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
-          <p>An RF frontend with PLL signal generation, developed for an urban drone-fence detection radar system.</p>
-          <!-- PHOTO: replace assets/images/drone-radar-frontend-v-band.jpg -->
-          <img src="assets/images/drone-radar-frontend-v-band.jpg" alt="Photo to follow: V-band RF frontend for drone detection" width="1600" height="1067" loading="lazy">
+          <p>An RF frontend with PLL signal generation, developed for an urban drone-fence detection radar system. The picture shows an antenna concept with simulated radiation patterns.</p>
+          <a href="assets/images/antenna-concept-v-band.png"><img src="assets/images/antenna-concept-v-band.png" alt="Cut-open model of a housing with three curved antennas, and two simulated 3D radiation patterns below" width="879" height="586" loading="lazy"></a>
           <dl class="specs">
             <div><dt>Technology</dt><dd>V-band, RF frontend, PLL signal generation, drone detection radar</dd></div>
             <div><dt>Methods</dt><dd>Frontend development</dd></div>
+          </dl>
+        </article>
+
+        <article class="project wide">
+          <h3>W-band MMIC mounting concept</h3>
+          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
+          <p>A concept for mounting MMICs onto PCBs using a coplanar waveguide transition. It can be cascaded for ultra-compact chip dimensions.</p>
+          <div class="figures pair">
+            <figure>
+              <a href="assets/images/mmic-mounting-w-band.png"><img src="assets/images/mmic-mounting-w-band.png" alt="Simulation model of a stepped coplanar line above a second part, with an arrow between them" width="696" height="464" loading="lazy"></a>
+              <figcaption>Simulation model of a transition with a stepped coplanar line. The arrow shows where the two parts meet.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/images/mmic-transition-w-band.png"><img src="assets/images/mmic-transition-w-band.png" alt="Simulation model with a bond wire from a metal line on the left to the contacts of a chip on the right" width="537" height="358" loading="lazy"></a>
+              <figcaption>Simulation model of the MMIC transition, with a bond wire between the line and the chip.</figcaption>
+            </figure>
+          </div>
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>W-band, MMIC, PCB, coplanar waveguide transition</dd></div>
+            <div><dt>Methods</dt><dd>Mounting concept, transition design</dd></div>
           </dl>
         </article>
 

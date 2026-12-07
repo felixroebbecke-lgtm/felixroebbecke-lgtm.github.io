@@ -2,7 +2,7 @@
 
 6 December 2026
 
-Felix, your website is live in [English](https://felixroebbecke-lgtm.github.io/) and [German](https://felixroebbecke-lgtm.github.io/de/), based on your completed CV. Please decide the three points below, check the wording, and send photos when you can. Short answers are enough.
+Felix, your website is live in [English](https://felixroebbecke-lgtm.github.io/) and [German](https://felixroebbecke-lgtm.github.io/de/), based on your completed CV. Please decide the three points below, check the wording, and check the pictures. Short answers are enough.
 
 **This file is public.** You can fill in the empty columns here on GitHub (pencil icon, then "Commit changes"), but don't write anything private. Send private answers directly instead.
 
@@ -35,24 +35,26 @@ Three things on the website are not word for word from your CV:
 - **Technology and Methods:** these lines under each project were put together from your CV. Please correct anything that is wrong.
 - **Tools:** no project names its software, because the CV doesn't say which tool was used where. If you send a list, such as "Rotary joint: CST", it can be added.
 
-## Photos to send
+## Pictures
 
-One place, the V-band frontend, still shows a grey temporary picture. Please ask the employer for permission before sending anything, because the website and its files are public.
+There are no grey placeholders left. More pictures are optional. Please make sure the employer allows each one, because the website and its files are public.
 
-| Project | What to send | Shape | Employer to ask | Cleared? |
+| Project | Pictures on the website | Shape | Employer to ask | Cleared? |
 | --- | --- | --- | --- | --- |
-| Ku-band radar frontend | A simulation picture and a microscope picture received. A photo is optional. | Landscape | Fraunhofer FHR | |
-| Rotary joint | Photo received | Landscape, 3:2 | Fraunhofer FHR | |
-| W-band MMIC mounting | Simulation picture received. A photo is optional. | Landscape, 3:2 | Fraunhofer FHR | |
-| V-band frontend for drone detection | Photo | Landscape, 3:2 | Fraunhofer FHR | |
-| Drone-controlled antenna test system | Two photos received, labels covered | Any | Schönhofer | |
+| Ku-band radar frontend | Simulation picture, microscope picture | Landscape | Fraunhofer FHR | |
+| Rotary joint | Photo | Landscape, 3:2 | Fraunhofer FHR | |
+| W-band MMIC mounting | Two simulation pictures | Landscape, 3:2 | Fraunhofer FHR | |
+| V-band frontend for drone detection | Antenna concept with radiation patterns | Landscape, 3:2 | Fraunhofer FHR | |
+| Drone-controlled antenna test system | Two photos, labels covered | Any | Schönhofer | |
 
-Please check the two pictures in the Ku-band project:
+Please check these pictures:
 
-- The field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project?
-- The microscope picture shows pin sizes (665 µm diameter, 1225 µm spacing). Do the pins belong to this project, and may the sizes be public?
+- Ku-band: the field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project?
+- Ku-band: the microscope picture shows pin sizes (665 µm diameter, 1225 µm spacing). Do the pins belong to this project, and may the sizes be public?
+- W-band: is the second picture described correctly, with a bond wire between the line and the chip?
+- V-band: does the antenna concept belong to the drone detection radar?
 
-Photos should be at least 1600 pixels wide. A simulation picture or a drawing also works if a photo isn't allowed. If there will be no picture for a project, say so and its space will be removed.
+Photos should be at least 1600 pixels wide.
 
 The test PCB project and the other two Schönhofer projects stay text only. The body-worn sensor project has no picture space, but one can be added if you have something to show.
 

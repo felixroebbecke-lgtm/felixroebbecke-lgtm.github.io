@@ -10,20 +10,21 @@ English text is in `index.html`, German text in `de/index.html`. Make every chan
 Each section starts with a comment such as `EXPERIENCE`.
 To add a job or degree, copy a whole `<li>...</li>` block and edit it.
 
-## Replace the temporary photos
+## Replace a picture
 
-Save the real photo over the temp file in `assets/images/`, **keeping the same file name**.
+Save the new picture over the old file in `assets/images/`, **keeping the same file name**.
 Both languages use the same photos. Then update the `alt="..."` text in `index.html` and `de/index.html`.
 
 | File | Shows | Shape |
 |---|---|---|
-| `gap-waveguide-field.png` | Simulated field in the gap waveguide (real picture) | any |
-| `gap-waveguide-microscope.jpg` | Pins under the microscope (real picture) | 4:3 |
-| `rotary-joint.jpg` | Rotary joint with mode converter (real photo) | 3:2 |
-| `mmic-mounting-w-band.png` | Model of the coplanar transition (real picture) | 3:2 |
-| `drone-radar-frontend-v-band.jpg` | V-band frontend for drone detection | 3:2 |
-| `drone-antenna-test.jpg` | Drone from above (real photo) | 3:4, upright |
-| `drone-antenna-test-electronics.jpg` | Electronics under the drone, labels covered (real photo) | 16:9 |
+| `gap-waveguide-field.png` | Simulated field in the gap waveguide | any |
+| `gap-waveguide-microscope.jpg` | Pins under the microscope | 4:3 |
+| `rotary-joint.jpg` | Rotary joint with mode converter | 3:2 |
+| `mmic-mounting-w-band.png` | Model of the coplanar transition | 3:2 |
+| `mmic-transition-w-band.png` | Model of the MMIC transition with bond wire | 3:2 |
+| `antenna-concept-v-band.png` | V-band antenna concept with radiation patterns | 3:2 |
+| `drone-antenna-test.jpg` | Drone from above | 3:4, upright |
+| `drone-antenna-test-electronics.jpg` | Electronics under the drone, labels covered | 16:9 |
 
 Other shapes work too; the page crops them around the centre. Try to stay under 500 KB per photo.
 
