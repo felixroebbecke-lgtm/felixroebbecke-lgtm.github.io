@@ -35,9 +35,9 @@ Three things on the website are not word for word from your CV:
 - **Technology and Methods:** these lines under each project were put together from your CV. Please correct anything that is wrong.
 - **Tools:** no project names its software, because the CV doesn't say which tool was used where. If you send a list, such as "Rotary joint: CST", it can be added.
 
-## Photos and video to send
+## Photos to send
 
-Seven places currently show a grey temporary picture. Please ask Fraunhofer FHR and Schönhofer for permission before sending anything, because the website and its files are public.
+Five places currently show a grey temporary picture. Please ask Fraunhofer FHR for permission before sending anything, because the website and its files are public.
 
 | Project | What to send | Shape | Employer to ask | Cleared? |
 | --- | --- | --- | --- | --- |
@@ -46,12 +46,10 @@ Seven places currently show a grey temporary picture. Please ask Fraunhofer FHR 
 | W-band MMIC mounting | Photo | Landscape, 3:2 | Fraunhofer FHR | |
 | V-band frontend for drone detection | Photo | Landscape, 3:2 | Fraunhofer FHR | |
 | Test PCBs for MIMO radar-on-chip | Photo | Landscape, 3:2 | Fraunhofer FHR | |
-| Direction-seeking antenna array | Photo | Landscape, 3:2 | Schönhofer | |
-| Drone-controlled antenna test | Video, or a YouTube link | Landscape | Schönhofer | |
 
 Photos should be at least 1600 pixels wide. A simulation picture or a drawing also works if a photo isn't allowed. If there will be no picture for a project, say so and its space will be removed.
 
-The software defined radio and body-worn sensor projects have no picture space. One can be added if you have something to show.
+The Schönhofer projects stay text only. The body-worn sensor project has no picture space, but one can be added if you have something to show.
 
 ## What is public
 

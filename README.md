@@ -22,17 +22,26 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 | `mmic-mounting-w-band.jpg` | W-band MMIC mounted on a PCB | 3:2 |
 | `drone-radar-frontend-v-band.jpg` | V-band frontend for drone detection | 3:2 |
 | `mimo-radar-test-pcb.jpg` | Test PCB for MIMO radar-on-chip | 3:2 |
-| `direction-seeking-array.jpg` | Direction-seeking antenna array | 3:2 |
-| `drone-antenna-test.jpg` | Still image for the drone test video | 3:2 |
 
 Other shapes work too; the page crops them around the centre. Try to stay under 500 KB per photo.
 
 ## Add a video
 
-Search for `VIDEO:` in `index.html` and `de/index.html`. The comment there has ready-made code for a YouTube video
-or for a short clip stored in `assets/videos/`. GitHub rejects files over 100 MB.
+Replace a project's `<img ...>` line in `index.html` and `de/index.html` with one of these:
+
+```html
+<!-- YouTube -->
+<iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="What the video shows" loading="lazy" allowfullscreen></iframe>
+
+<!-- Short clip saved in assets/videos/ (in de/index.html, start the path with ../) -->
+<video controls preload="none"><source src="assets/videos/FILE.mp4" type="video/mp4"></video>
+```
+
+GitHub rejects files over 100 MB; keep clips under about 25 MB.
 
 ## Keep in mind
 
 This repository is public, including its history. Do not add a portrait, email address, phone number,
 street address or the CV PDF, and only publish lab or work photos the employer has cleared.
+Cover all serial numbers, part numbers and QR codes in photos **before** uploading them.
+The Schönhofer projects stay text only: no photos or videos.
