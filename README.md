@@ -17,11 +17,13 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 
 | File | Shows | Shape |
 |---|---|---|
-| `radar-frontend-ku-band.jpg` | Ku-band radar frontend | 16:9, about 1600 px wide |
+| `gap-waveguide-field.png` | Simulated field in the gap waveguide (real picture) | any |
+| `gap-waveguide-microscope.jpg` | Pins under the microscope (real picture) | 4:3 |
 | `rotary-joint.jpg` | Rotary joint with mode converter (real photo) | 3:2 |
-| `mmic-mounting-w-band.jpg` | W-band MMIC mounted on a PCB | 3:2 |
+| `mmic-mounting-w-band.png` | Model of the coplanar transition (real picture) | 3:2 |
 | `drone-radar-frontend-v-band.jpg` | V-band frontend for drone detection | 3:2 |
-| `mimo-radar-test-pcb.jpg` | Test PCB for MIMO radar-on-chip | 3:2 |
+| `drone-antenna-test.jpg` | Drone from above (real photo) | 3:4, upright |
+| `drone-antenna-test-electronics.jpg` | Electronics under the drone, labels covered (real photo) | 16:9 |
 
 Other shapes work too; the page crops them around the centre. Try to stay under 500 KB per photo.
 
@@ -44,4 +46,4 @@ GitHub rejects files over 100 MB; keep clips under about 25 MB.
 This repository is public, including its history. Do not add a portrait, email address, phone number,
 street address or the CV PDF, and only publish lab or work photos the employer has cleared.
 Cover all serial numbers, part numbers and QR codes in photos **before** uploading them.
-The Schönhofer projects stay text only: no photos or videos.
+Of the Schönhofer projects, only the drone test system has photos. The other two stay text only.

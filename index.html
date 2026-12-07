@@ -71,8 +71,17 @@
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>For my master's thesis I investigated gap-waveguide technology by developing and testing a Ku-band radar frontend system. The design includes a rotary joint, an integrated bandpass filter, a power divider and a dual-fed resonant slotted waveguide antenna array.</p>
         </div>
-        <!-- PHOTO: replace assets/images/radar-frontend-ku-band.jpg -->
-        <img src="assets/images/radar-frontend-ku-band.jpg" alt="Photo to follow: Ku-band radar frontend" width="1600" height="900">
+        <!-- Simulation and microscope pictures. Clicking one opens it in full size. A GIF works too: change the file name here and in the other language. -->
+        <div class="figures">
+          <figure>
+            <a href="assets/images/gap-waveguide-field.png"><img src="assets/images/gap-waveguide-field.png" alt="Ridge gap waveguide with rows of pins, next to five field plots from 40 to 60 GHz. At 40 and 45 GHz the field spreads into the pins, at 60 GHz it stays on the ridge." width="861" height="369"></a>
+            <figcaption>Simulated electric field in a ridge gap waveguide. At 60 GHz the pins keep the wave on the ridge, at 40 GHz it still spreads between them.</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/images/gap-waveguide-microscope.jpg"><img src="assets/images/gap-waveguide-microscope.jpg" alt="Microscope picture of round metal pins from above, with one diameter and one distance marked" width="1200" height="900"></a>
+            <figcaption>Pins of a 3D-printed gap waveguide under the microscope: about 0.67 mm in diameter and 1.23 mm apart, centre to centre.</figcaption>
+          </figure>
+        </div>
         <dl class="specs">
           <div><dt>Technology</dt><dd>Gap waveguide, Ku-band, bandpass filter, power divider, slotted waveguide antenna array</dd></div>
           <div><dt>Methods</dt><dd>System development, component design, testing</dd></div>
@@ -95,8 +104,7 @@
           <h3>W-band MMIC mounting concept</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>A concept for mounting MMICs onto PCBs using a coplanar waveguide transition. It can be cascaded for ultra-compact chip dimensions.</p>
-          <!-- PHOTO: replace assets/images/mmic-mounting-w-band.jpg -->
-          <img src="assets/images/mmic-mounting-w-band.jpg" alt="Photo to follow: W-band MMIC mounted on a PCB" width="1600" height="1067" loading="lazy">
+          <img src="assets/images/mmic-mounting-w-band.png" alt="Simulation model of a transition with a stepped coplanar line. An arrow shows where the two parts meet." width="696" height="464" loading="lazy">
           <dl class="specs">
             <div><dt>Technology</dt><dd>W-band, MMIC, PCB, coplanar waveguide transition</dd></div>
             <div><dt>Methods</dt><dd>Mounting concept, transition design</dd></div>
@@ -119,15 +127,27 @@
           <h3>Test PCBs for MIMO radar-on-chip</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
           <p>Several test PCBs to evaluate and characterize the RF performance of MIMO radar-on-chip MMIC designs.</p>
-          <!-- PHOTO: replace assets/images/mimo-radar-test-pcb.jpg -->
-          <img src="assets/images/mimo-radar-test-pcb.jpg" alt="Photo to follow: test PCB for a MIMO radar-on-chip MMIC" width="1600" height="1067" loading="lazy">
           <dl class="specs">
             <div><dt>Technology</dt><dd>MIMO radar-on-chip, MMIC, RF PCBs</dd></div>
             <div><dt>Methods</dt><dd>PCB design, RF characterization</dd></div>
           </dl>
         </article>
 
-        <!-- Schönhofer projects: text only, no photos or videos. -->
+        <!-- Schönhofer projects. Only the drone project has photos; the other two stay text only. -->
+        <article class="project wide">
+          <h3>Drone-controlled antenna test system</h3>
+          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Germany</p>
+          <p>A drone with GPS correction data, used to measure how well direction-seeking antennas perform.</p>
+          <div class="figures upright-first">
+            <a href="assets/images/drone-antenna-test.jpg"><img src="assets/images/drone-antenna-test.jpg" alt="Drone with eight arms seen from above, carrying two antennas on round metal plates" width="1125" height="1500" loading="lazy"></a>
+            <a href="assets/images/drone-antenna-test-electronics.jpg"><img src="assets/images/drone-antenna-test-electronics.jpg" alt="Electronics mounted under the drone, with a red navigation sensor in the middle. Labels are covered." width="1600" height="900" loading="lazy"></a>
+          </div>
+          <dl class="specs">
+            <div><dt>Technology</dt><dd>Drone, GPS correction data, direction-seeking antennas</dd></div>
+            <div><dt>Methods</dt><dd>Test system development, antenna measurement</dd></div>
+          </dl>
+        </article>
+
         <article class="project">
           <h3>Direction-seeking antenna array</h3>
           <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Germany</p>
@@ -135,16 +155,6 @@
           <dl class="specs">
             <div><dt>Technology</dt><dd>Direction-seeking antenna array, RF spectrum observation</dd></div>
             <div><dt>Methods</dt><dd>Antenna design, simulation, testing</dd></div>
-          </dl>
-        </article>
-
-        <article class="project">
-          <h3>Drone-controlled antenna test system</h3>
-          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Germany</p>
-          <p>A drone with GPS correction data, used to measure how well direction-seeking antennas perform.</p>
-          <dl class="specs">
-            <div><dt>Technology</dt><dd>Drone, GPS correction data, direction-seeking antennas</dd></div>
-            <div><dt>Methods</dt><dd>Test system development, antenna measurement</dd></div>
           </dl>
         </article>
 

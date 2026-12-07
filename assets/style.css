@@ -132,7 +132,11 @@ h1 span { white-space: nowrap; }
 .specs div { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; }
 .specs div + div { margin-top: 0.25rem; }
 .specs dt { color: var(--navy); font-weight: 700; }
-.lead img { aspect-ratio: 16 / 9; }
+/* Pictures with captions: below each other on phones. On wider screens
+   the two share a row at equal height. */
+.figures { display: grid; gap: 1.5rem; margin-top: 1.1rem; }
+.project .figures img { margin: 0; aspect-ratio: auto; }
+.figures figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.875rem; }
 .lead h3 { font-size: 1.375rem; }
 /* Every project spans five rows (name, company, text, photo, details),
    so these line up between neighbours. */
@@ -164,6 +168,9 @@ footer::before { content: ""; display: block; height: 1px; margin-bottom: 1rem; 
 @media (min-width: 44rem) {
   nav { order: 0; width: auto; margin-left: auto; font-size: inherit; }
   .project-grid { grid-template-columns: 1fr 1fr; }
+  .figures { grid-template-columns: 2.333fr 1.333fr; }
+  .upright-first { grid-template-columns: 0.75fr 1.778fr; }
+  .project-grid .wide { grid-column: 1 / -1; }
   .entries li { grid-template-columns: 1fr auto; }
   .entries .dates { order: 1; padding-top: 0.1rem; white-space: nowrap; }
   .skills div { grid-template-columns: 2fr 3fr; }

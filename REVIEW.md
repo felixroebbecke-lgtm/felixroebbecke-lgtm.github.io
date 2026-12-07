@@ -37,19 +37,24 @@ Three things on the website are not word for word from your CV:
 
 ## Photos to send
 
-Four places currently show a grey temporary picture. Please ask Fraunhofer FHR for permission before sending anything, because the website and its files are public.
+One place, the V-band frontend, still shows a grey temporary picture. Please ask the employer for permission before sending anything, because the website and its files are public.
 
 | Project | What to send | Shape | Employer to ask | Cleared? |
 | --- | --- | --- | --- | --- |
-| Ku-band radar frontend | Photo, shown largest | Landscape, 16:9 | Fraunhofer FHR | |
+| Ku-band radar frontend | A simulation picture and a microscope picture received. A photo is optional. | Landscape | Fraunhofer FHR | |
 | Rotary joint | Photo received | Landscape, 3:2 | Fraunhofer FHR | |
-| W-band MMIC mounting | Photo | Landscape, 3:2 | Fraunhofer FHR | |
+| W-band MMIC mounting | Simulation picture received. A photo is optional. | Landscape, 3:2 | Fraunhofer FHR | |
 | V-band frontend for drone detection | Photo | Landscape, 3:2 | Fraunhofer FHR | |
-| Test PCBs for MIMO radar-on-chip | Photo | Landscape, 3:2 | Fraunhofer FHR | |
+| Drone-controlled antenna test system | Two photos received, labels covered | Any | Schönhofer | |
+
+Please check the two pictures in the Ku-band project:
+
+- The field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project?
+- The microscope picture shows pin sizes (665 µm diameter, 1225 µm spacing). Do the pins belong to this project, and may the sizes be public?
 
 Photos should be at least 1600 pixels wide. A simulation picture or a drawing also works if a photo isn't allowed. If there will be no picture for a project, say so and its space will be removed.
 
-The Schönhofer projects stay text only. The body-worn sensor project has no picture space, but one can be added if you have something to show.
+The test PCB project and the other two Schönhofer projects stay text only. The body-worn sensor project has no picture space, but one can be added if you have something to show.
 
 ## What is public
 

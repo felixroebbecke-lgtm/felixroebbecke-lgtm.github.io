@@ -66,8 +66,17 @@
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>In meiner Masterarbeit habe ich die Gap-Waveguide-Technologie untersucht und dafür ein Ku-Band-Radar-Frontend entwickelt und getestet. Zum Entwurf gehören eine Drehkupplung, ein integrierter Bandpassfilter, ein Leistungsteiler und ein zweifach gespeistes, resonantes Schlitzhohlleiter-Antennenarray.</p>
         </div>
-        <!-- PHOTO: replace assets/images/radar-frontend-ku-band.jpg -->
-        <img src="../assets/images/radar-frontend-ku-band.jpg" alt="Foto folgt: Ku-Band-Radar-Frontend" width="1600" height="900">
+        <!-- Simulation and microscope pictures. Clicking one opens it in full size. A GIF works too: change the file name here and in the other language. -->
+        <div class="figures">
+          <figure>
+            <a href="../assets/images/gap-waveguide-field.png"><img src="../assets/images/gap-waveguide-field.png" alt="Ridge Gap Waveguide mit Stiftreihen, daneben fünf Feldbilder von 40 bis 60 GHz. Bei 40 und 45 GHz breitet sich das Feld zwischen den Stiften aus, bei 60 GHz bleibt es auf dem Steg." width="861" height="369"></a>
+            <figcaption>Simuliertes elektrisches Feld in einem Ridge Gap Waveguide. Bei 60 GHz halten die Stifte die Welle auf dem Steg, bei 40 GHz breitet sie sich noch zwischen ihnen aus.</figcaption>
+          </figure>
+          <figure>
+            <a href="../assets/images/gap-waveguide-microscope.jpg"><img src="../assets/images/gap-waveguide-microscope.jpg" alt="Mikroskopaufnahme runder Metallstifte von oben, ein Durchmesser und ein Abstand sind eingezeichnet" width="1200" height="900"></a>
+            <figcaption>Stifte eines 3D-gedruckten Gap Waveguide unter dem Mikroskop: etwa 0,67 mm Durchmesser und 1,23 mm Abstand von Mitte zu Mitte.</figcaption>
+          </figure>
+        </div>
         <dl class="specs">
           <div><dt>Technologie</dt><dd>Gap Waveguide, Ku-Band, Bandpassfilter, Leistungsteiler, Schlitzhohlleiter-Antennenarray</dd></div>
           <div><dt>Methoden</dt><dd>Systementwicklung, Komponentenentwurf, Test</dd></div>
@@ -90,8 +99,7 @@
           <h3>Montagekonzept für W-Band-MMICs</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>Ein Konzept zur Montage von MMICs auf Leiterplatten über einen Koplanarleitungs-Übergang. Es ist kaskadierbar und damit für besonders kompakte Chipabmessungen geeignet.</p>
-          <!-- PHOTO: replace assets/images/mmic-mounting-w-band.jpg -->
-          <img src="../assets/images/mmic-mounting-w-band.jpg" alt="Foto folgt: W-Band-MMIC auf einer Leiterplatte" width="1600" height="1067" loading="lazy">
+          <img src="../assets/images/mmic-mounting-w-band.png" alt="Simulationsmodell eines Übergangs mit gestufter Koplanarleitung. Ein Pfeil zeigt, wo die beiden Teile zusammenkommen." width="696" height="464" loading="lazy">
           <dl class="specs">
             <div><dt>Technologie</dt><dd>W-Band, MMIC, Leiterplatte, Koplanarleitungs-Übergang</dd></div>
             <div><dt>Methoden</dt><dd>Montagekonzept, Entwurf des Übergangs</dd></div>
@@ -114,15 +122,27 @@
           <h3>Testplatinen für MIMO-Radar-on-Chip</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
           <p>Mehrere Testplatinen, mit denen die HF-Eigenschaften von MIMO-Radar-on-Chip-MMICs bewertet und charakterisiert werden.</p>
-          <!-- PHOTO: replace assets/images/mimo-radar-test-pcb.jpg -->
-          <img src="../assets/images/mimo-radar-test-pcb.jpg" alt="Foto folgt: Testplatine für einen MIMO-Radar-on-Chip-MMIC" width="1600" height="1067" loading="lazy">
           <dl class="specs">
             <div><dt>Technologie</dt><dd>MIMO-Radar-on-Chip, MMIC, HF-Leiterplatten</dd></div>
             <div><dt>Methoden</dt><dd>Leiterplattenentwurf, HF-Charakterisierung</dd></div>
           </dl>
         </article>
 
-        <!-- Schönhofer projects: text only, no photos or videos. -->
+        <!-- Schönhofer projects. Only the drone project has photos; the other two stay text only. -->
+        <article class="project wide">
+          <h3>Drohnengesteuertes Antennen-Testsystem</h3>
+          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Deutschland</p>
+          <p>Eine Drohne mit GPS-Korrekturdaten, mit der die Leistung von Peilantennen gemessen wird.</p>
+          <div class="figures upright-first">
+            <a href="../assets/images/drone-antenna-test.jpg"><img src="../assets/images/drone-antenna-test.jpg" alt="Drohne mit acht Armen von oben, mit zwei Antennen auf runden Metallplatten" width="1125" height="1500" loading="lazy"></a>
+            <a href="../assets/images/drone-antenna-test-electronics.jpg"><img src="../assets/images/drone-antenna-test-electronics.jpg" alt="Elektronik unter der Drohne, in der Mitte ein roter Navigationssensor. Beschriftungen sind verdeckt." width="1600" height="900" loading="lazy"></a>
+          </div>
+          <dl class="specs">
+            <div><dt>Technologie</dt><dd>Drohne, GPS-Korrekturdaten, Peilantennen</dd></div>
+            <div><dt>Methoden</dt><dd>Entwicklung des Testsystems, Antennenmessung</dd></div>
+          </dl>
+        </article>
+
         <article class="project">
           <h3>Peilantennen-Array</h3>
           <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Deutschland</p>
@@ -130,16 +150,6 @@
           <dl class="specs">
             <div><dt>Technologie</dt><dd>Peilantennen-Array, Beobachtung des HF-Spektrums</dd></div>
             <div><dt>Methoden</dt><dd>Antennenentwurf, Simulation, Test</dd></div>
-          </dl>
-        </article>
-
-        <article class="project">
-          <h3>Drohnengesteuertes Antennen-Testsystem</h3>
-          <p class="where"><b>Schönhofer Sales and Engineering</b> | 2018 – 2020 | Siegburg, Deutschland</p>
-          <p>Eine Drohne mit GPS-Korrekturdaten, mit der die Leistung von Peilantennen gemessen wird.</p>
-          <dl class="specs">
-            <div><dt>Technologie</dt><dd>Drohne, GPS-Korrekturdaten, Peilantennen</dd></div>
-            <div><dt>Methoden</dt><dd>Entwicklung des Testsystems, Antennenmessung</dd></div>
           </dl>
         </article>
 
