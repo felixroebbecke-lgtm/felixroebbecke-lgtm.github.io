@@ -31,7 +31,7 @@ Your CV is in English, so the German text is a translation. These are the terms 
 
 Three things on the website are not word for word from your CV:
 
-- **Intro:** "from Ku-band to W-band" summarises the bands of your Fraunhofer projects.
+- **Intro:** "from Ku-band to mmWave" summarises the bands of your Fraunhofer projects.
 - **Technology and Methods:** these lines under each project were put together from your CV. Please correct anything that is wrong.
 - **Tools:** no project names its software, because the CV doesn't say which tool was used where. If you send a list, such as "Rotary joint: CST", it can be added.
 
@@ -43,7 +43,7 @@ There are no grey placeholders left. More pictures are optional. Please make sur
 | --- | --- | --- | --- | --- |
 | Ku-band radar frontend | Simulation picture, microscope picture | Landscape | Fraunhofer FHR | |
 | Rotary joint | Photo | Landscape, 3:2 | Fraunhofer FHR | |
-| W-band MMIC mounting | Two simulation pictures | Landscape, 3:2 | Fraunhofer FHR | |
+| mmWave MMIC mounting | Collage of models, S-parameters and field plots | Landscape | Fraunhofer FHR | |
 | V-band frontend for drone detection | Antenna concept with radiation patterns | Landscape, 3:2 | Fraunhofer FHR | |
 | Drone-controlled antenna test system | Two photos, labels covered | Any | Schönhofer | |
 
@@ -51,7 +51,7 @@ Please check these pictures:
 
 - Ku-band: the field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project?
 - Ku-band: the microscope picture shows pin sizes (665 µm diameter, 1225 µm spacing). Do the pins belong to this project, and may the sizes be public?
-- W-band: is the second picture described correctly, with a bond wire between the line and the chip?
+- mmWave MMIC mounting: is the collage described correctly, with a bond wire at the top and the stepped coplanar transition below it? Your CV still says "W-band" for this project.
 - V-band: does the antenna concept belong to the drone detection radar?
 
 Photos should be at least 1600 pixels wide.

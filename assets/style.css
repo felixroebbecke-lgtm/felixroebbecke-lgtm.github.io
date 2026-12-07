@@ -136,7 +136,9 @@ h1 span { white-space: nowrap; }
    the two share a row at equal height. */
 .figures { display: grid; gap: 1.5rem; margin-top: 1.1rem; }
 .project .figures img { margin: 0; aspect-ratio: auto; }
-.figures figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.875rem; }
+.collage { max-width: 746px; margin-top: 1.1rem; }
+.project .collage img { margin: 0; aspect-ratio: auto; }
+:is(.figures, .collage) figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.875rem; }
 .lead h3 { font-size: 1.375rem; }
 /* Every project spans five rows (name, company, text, photo, details),
    so these line up between neighbours. */
@@ -170,7 +172,6 @@ footer::before { content: ""; display: block; height: 1px; margin-bottom: 1rem; 
   .project-grid { grid-template-columns: 1fr 1fr; }
   .figures { grid-template-columns: 2.333fr 1.333fr; }
   .upright-first { grid-template-columns: 0.75fr 1.778fr; }
-  .pair { grid-template-columns: 1fr 1fr; }
   .project-grid .wide { grid-column: 1 / -1; }
   .entries li { grid-template-columns: 1fr auto; }
   .entries .dates { order: 1; padding-top: 0.1rem; white-space: nowrap; }

@@ -20,8 +20,7 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 | `gap-waveguide-field.png` | Simulated field in the gap waveguide | any |
 | `gap-waveguide-microscope.jpg` | Pins under the microscope | 4:3 |
 | `rotary-joint.jpg` | Rotary joint with mode converter | 3:2 |
-| `mmic-mounting-w-band.png` | Model of the coplanar transition | 3:2 |
-| `mmic-transition-w-band.png` | Model of the MMIC transition with bond wire | 3:2 |
+| `mmic-transition.png` | Collage of the MMIC transition: models, S-parameters, field plots | any |
 | `antenna-concept-v-band.png` | V-band antenna concept with radiation patterns | 3:2 |
 | `drone-antenna-test.jpg` | Drone from above | 3:4, upright |
 | `drone-antenna-test-electronics.jpg` | Electronics under the drone, labels covered | 16:9 |
