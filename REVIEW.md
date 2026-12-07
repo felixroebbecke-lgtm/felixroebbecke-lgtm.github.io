@@ -37,12 +37,12 @@ Three things on the website are not word for word from your CV:
 
 ## Photos to send
 
-Five places currently show a grey temporary picture. Please ask Fraunhofer FHR for permission before sending anything, because the website and its files are public.
+Four places currently show a grey temporary picture. Please ask Fraunhofer FHR for permission before sending anything, because the website and its files are public.
 
 | Project | What to send | Shape | Employer to ask | Cleared? |
 | --- | --- | --- | --- | --- |
 | Ku-band radar frontend | Photo, shown largest | Landscape, 16:9 | Fraunhofer FHR | |
-| Rotary joint | Photo | Landscape, 3:2 | Fraunhofer FHR | |
+| Rotary joint | Photo received | Landscape, 3:2 | Fraunhofer FHR | |
 | W-band MMIC mounting | Photo | Landscape, 3:2 | Fraunhofer FHR | |
 | V-band frontend for drone detection | Photo | Landscape, 3:2 | Fraunhofer FHR | |
 | Test PCBs for MIMO radar-on-chip | Photo | Landscape, 3:2 | Fraunhofer FHR | |

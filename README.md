@@ -18,7 +18,7 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 | File | Shows | Shape |
 |---|---|---|
 | `radar-frontend-ku-band.jpg` | Ku-band radar frontend | 16:9, about 1600 px wide |
-| `rotary-joint.jpg` | Rotary joint with mode converter | 3:2 |
+| `rotary-joint.jpg` | Rotary joint with mode converter (real photo) | 3:2 |
 | `mmic-mounting-w-band.jpg` | W-band MMIC mounted on a PCB | 3:2 |
 | `drone-radar-frontend-v-band.jpg` | V-band frontend for drone detection | 3:2 |
 | `mimo-radar-test-pcb.jpg` | Test PCB for MIMO radar-on-chip | 3:2 |
