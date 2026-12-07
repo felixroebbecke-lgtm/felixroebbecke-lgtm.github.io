@@ -21,7 +21,8 @@ Both languages use the same photos. Then update the `alt="..."` text in `index.h
 | `gap-waveguide-microscope.jpg` | Pins under the microscope, sizes blurred | 4:3 |
 | `rotary-joint.jpg` | Rotary joint with mode converter | 3:2 |
 | `mmic-transition.png` | Collage of the MMIC transition: models, S-parameters, field plots | any |
-| `antenna-concept-v-band.png` | V-band antenna concept with radiation patterns | 3:2 |
+| `antenna-concept-v-band.png` | V-band antenna concept | any |
+| `radiation-patterns-v-band.png` | Radiation patterns of the V-band antenna concept | same as the antenna concept |
 | `drone-antenna-test.jpg` | Drone from above | 3:4, upright |
 | `drone-antenna-test-electronics.jpg` | Electronics under the drone, labels covered | 16:9 |
 

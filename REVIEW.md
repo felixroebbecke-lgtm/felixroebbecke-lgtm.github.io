@@ -8,6 +8,8 @@ Felix, your website is live in [English](https://felixroebbecke-lgtm.github.io/)
 
 ## Your decisions
 
+The answers in this table and in "Wording to check" are on the website since 7 December 2026.
+
 | No. | Question | On the website now | Suggestion | Your answer |
 | --- | --- | --- | --- | --- |
 | 1 | Which degree goes in the headline? | "M.Eng. Electrical Engineering", as at the top of your CV. The Education section says "Electronic System Development". | Use the name on your degree certificate in both places, and in the CV. |"Electronic System Development" should be used at the top |
@@ -41,10 +43,9 @@ There are no grey placeholders left. More pictures are optional. Please make sur
 
 | Project | Pictures on the website | Shape | Employer to ask | Cleared? |
 | --- | --- | --- | --- | --- |
-| Ku-band radar frontend | Simulation picture, microscope picture | Landscape | Fraunhofer FHR | |
-| Rotary joint | Photo | Landscape, 3:2 | Fraunhofer FHR | |
+| Ku-band radar frontend | Rotary joint photo, microscope picture, simulation picture | Landscape | Fraunhofer FHR | |
 | mmWave MMIC mounting | Collage of models, S-parameters and field plots | Landscape | Fraunhofer FHR | |
-| V-band frontend for drone detection | Antenna concept with radiation patterns | Landscape, 3:2 | Fraunhofer FHR | |
+| V-band frontend for drone detection | Antenna concept, radiation patterns | Landscape, 3:2 | Fraunhofer FHR | |
 | Drone-controlled antenna test system | Two photos, labels covered | Any | Schönhofer | |
 
 Please check these pictures:

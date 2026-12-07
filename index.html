@@ -39,7 +39,7 @@
     <section class="hero" id="top">
       <div class="wrap hero-text">
         <h1>Felix <span>Schulze-Röbbecke</span></h1>
-        <p class="role">RF Systems Engineer | M.Eng. Electrical Engineering</p>
+        <p class="role">RF Systems Engineer | M.Eng. Electronic System Development</p>
         <p class="intro">I design, simulate and test radar frontends, antennas and gap-waveguide hardware, from Ku-band to mmWave.</p>
       </div>
 
@@ -68,42 +68,44 @@
         <div>
           <h3>Ku-band radar frontend in gap-waveguide technology</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
-          <p>For my master's thesis I investigated gap-waveguide technology by developing and testing a Ku-band radar frontend system. The design includes a rotary joint, an integrated bandpass filter, a power divider and a dual-fed resonant slotted waveguide antenna array.</p>
+          <p>For my master's thesis I investigated gap-waveguide technology by developing and testing a Ku-band radar frontend system. The design includes a novel rotary joint with a mode converter from rectangular TE<sub>10</sub> to circular TM<sub>01</sub>, an integrated bandpass filter, a power divider and a dual-fed resonant slotted waveguide antenna array.</p>
         </div>
-        <!-- Simulation and microscope pictures. Clicking one opens it in full size. A GIF works too: change the file name here and in the other language. -->
-        <div class="figures">
+        <!-- Photo, microscope and simulation pictures. Clicking one opens it in full size. A GIF works too: change the file name here and in the other language. -->
+        <div class="figures hardware">
           <figure>
-            <a href="assets/images/gap-waveguide-field.png"><img src="assets/images/gap-waveguide-field.png" alt="Ridge gap waveguide with rows of pins, next to five field plots from 40 to 60 GHz. At 40 and 45 GHz the field spreads into the pins, at 60 GHz it stays on the ridge." width="861" height="369"></a>
-            <figcaption>Simulated electric field in a ridge gap waveguide. At 60 GHz the pins keep the wave on the ridge, at 40 GHz it still spreads between them.</figcaption>
+            <a href="assets/images/rotary-joint.jpg"><img src="assets/images/rotary-joint.jpg" alt="Cylindrical metal rotary joint held in a vise, with a yellow measurement cable connected at the top and bottom" width="1170" height="780"></a>
+            <figcaption>Rotary joint with mode converter, connected for a measurement.</figcaption>
           </figure>
           <figure>
             <a href="assets/images/gap-waveguide-microscope.jpg"><img src="assets/images/gap-waveguide-microscope.jpg" alt="Microscope picture of round metal pins from above, with one diameter and one distance marked" width="1200" height="900"></a>
             <figcaption>Pins of a 3D-printed gap waveguide under the microscope.</figcaption>
           </figure>
+          <figure>
+            <a href="assets/images/gap-waveguide-field.png"><img src="assets/images/gap-waveguide-field.png" alt="Ridge gap waveguide with rows of pins, next to five field plots from 40 to 60 GHz. At 40 and 45 GHz the field spreads into the pins, at 60 GHz it stays on the ridge." width="861" height="369"></a>
+            <figcaption>Simulated electric field in a ridge gap waveguide. At 60 GHz the pins keep the wave on the ridge, at 40 GHz it still spreads between them.</figcaption>
+          </figure>
         </div>
         <dl class="specs">
-          <div><dt>Technology</dt><dd>Gap waveguide, Ku-band, bandpass filter, power divider, slotted waveguide antenna array</dd></div>
+          <div><dt>Technology</dt><dd>Gap waveguide, Ku-band, rotary joint, TE<sub>10</sub> to TM<sub>01</sub> mode conversion, bandpass filter, power divider, slotted waveguide antenna array</dd></div>
           <div><dt>Methods</dt><dd>System development, component design, testing</dd></div>
         </dl>
       </article>
 
       <div class="project-grid">
-        <article class="project">
-          <h3>Rotary joint with mode converter</h3>
-          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
-          <p>A novel rotary joint with a mode converter from rectangular TE<sub>10</sub> to circular TM<sub>01</sub>, designed in gap-waveguide technology as part of my master's thesis.</p>
-          <img src="assets/images/rotary-joint.jpg" alt="Cylindrical metal rotary joint held in a vise, with a yellow measurement cable connected at the top and bottom" width="1170" height="780" loading="lazy">
-          <dl class="specs">
-            <div><dt>Technology</dt><dd>Gap waveguide, rotary joint, TE<sub>10</sub> to TM<sub>01</sub> mode conversion</dd></div>
-            <div><dt>Methods</dt><dd>Component design, testing</dd></div>
-          </dl>
-        </article>
-
-        <article class="project">
+        <article class="project wide">
           <h3>V-band frontend for drone detection</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Germany</p>
-          <p>An RF frontend with PLL signal generation, developed for an urban drone-fence detection radar system. The picture shows an antenna concept with simulated radiation patterns.</p>
-          <a href="assets/images/antenna-concept-v-band.png"><img src="assets/images/antenna-concept-v-band.png" alt="Cut-open model of a housing with three curved antennas, and two simulated 3D radiation patterns below" width="879" height="586" loading="lazy"></a>
+          <p>An RF frontend with PLL signal generation, developed for an urban drone-fence detection radar system.</p>
+          <div class="figures pair">
+            <figure>
+              <a href="assets/images/antenna-concept-v-band.png"><img src="assets/images/antenna-concept-v-band.png" alt="Cut-open model of a housing with three curved antennas" width="655" height="275" loading="lazy"></a>
+              <figcaption>Antenna concept for the V-band.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/images/radiation-patterns-v-band.png"><img src="assets/images/radiation-patterns-v-band.png" alt="Two simulated 3D radiation patterns with colour scales in dBi" width="655" height="275" loading="lazy"></a>
+              <figcaption>Simulated radiation patterns of the antenna concept.</figcaption>
+            </figure>
+          </div>
           <dl class="specs">
             <div><dt>Technology</dt><dd>V-band, RF frontend, PLL signal generation, drone detection radar</dd></div>
             <div><dt>Methods</dt><dd>Frontend development</dd></div>

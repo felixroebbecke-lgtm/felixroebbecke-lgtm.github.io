@@ -39,7 +39,7 @@
     <section class="hero" id="top">
       <div class="wrap hero-text">
         <h1>Felix <span>Schulze-Röbbecke</span></h1>
-        <p class="role">HF-Systemingenieur | M.Eng. Elektrotechnik</p>
+        <p class="role">HF-Systemingenieur | M.Eng. Electronic System Development</p>
         <p class="intro">Ich entwerfe, simuliere und teste Radar-Frontends, Antennen und Gap-Waveguide-Komponenten vom Ku-Band bis in den Millimeterwellenbereich.</p>
       </div>
 
@@ -64,42 +64,44 @@
         <div>
           <h3>Ku-Band-Radar-Frontend in Gap-Waveguide-Technologie</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
-          <p>In meiner Masterarbeit habe ich die Gap-Waveguide-Technologie untersucht und dafür ein Ku-Band-Radar-Frontend entwickelt und getestet. Zum Entwurf gehören eine Drehkupplung, ein integrierter Bandpassfilter, ein Leistungsteiler und ein zweifach gespeistes, resonantes Schlitzhohlleiter-Antennenarray.</p>
+          <p>In meiner Masterarbeit habe ich die Gap-Waveguide-Technologie untersucht und dafür ein Ku-Band-Radar-Frontend entwickelt und getestet. Zum Entwurf gehören ein neuartiger Rotary Joint mit Mode Converter vom TE<sub>10</sub>-Mode im Rechteckhohlleiter zum TM<sub>01</sub>-Mode im Rundhohlleiter, ein integrierter Bandpassfilter, ein Leistungsteiler und ein Dual-fed Resonant Slotted Waveguide Antenna Array.</p>
         </div>
-        <!-- Simulation and microscope pictures. Clicking one opens it in full size. A GIF works too: change the file name here and in the other language. -->
-        <div class="figures">
+        <!-- Photo, microscope and simulation pictures. Clicking one opens it in full size. A GIF works too: change the file name here and in the other language. -->
+        <div class="figures hardware">
           <figure>
-            <a href="../assets/images/gap-waveguide-field.png"><img src="../assets/images/gap-waveguide-field.png" alt="Ridge Gap Waveguide mit Stiftreihen, daneben fünf Feldbilder von 40 bis 60 GHz. Bei 40 und 45 GHz breitet sich das Feld zwischen den Stiften aus, bei 60 GHz bleibt es auf dem Steg." width="861" height="369"></a>
-            <figcaption>Simuliertes elektrisches Feld in einem Ridge Gap Waveguide. Bei 60 GHz halten die Stifte die Welle auf dem Steg, bei 40 GHz breitet sie sich noch zwischen ihnen aus.</figcaption>
+            <a href="../assets/images/rotary-joint.jpg"><img src="../assets/images/rotary-joint.jpg" alt="Zylindrischer Rotary Joint aus Metall in einem Schraubstock, oben und unten mit je einem gelben Messkabel verbunden" width="1170" height="780"></a>
+            <figcaption>Rotary Joint mit Mode Converter, angeschlossen für eine Messung.</figcaption>
           </figure>
           <figure>
             <a href="../assets/images/gap-waveguide-microscope.jpg"><img src="../assets/images/gap-waveguide-microscope.jpg" alt="Mikroskopaufnahme runder Metallstifte von oben, ein Durchmesser und ein Abstand sind eingezeichnet" width="1200" height="900"></a>
             <figcaption>Stifte eines 3D-gedruckten Gap Waveguide unter dem Mikroskop.</figcaption>
           </figure>
+          <figure>
+            <a href="../assets/images/gap-waveguide-field.png"><img src="../assets/images/gap-waveguide-field.png" alt="Ridge Gap Waveguide mit Stiftreihen, daneben fünf Feldbilder von 40 bis 60 GHz. Bei 40 und 45 GHz breitet sich das Feld zwischen den Stiften aus, bei 60 GHz bleibt es auf dem Steg." width="861" height="369"></a>
+            <figcaption>Simuliertes elektrisches Feld in einem Ridge Gap Waveguide. Bei 60 GHz halten die Stifte die Welle auf dem Steg, bei 40 GHz breitet sie sich noch zwischen ihnen aus.</figcaption>
+          </figure>
         </div>
         <dl class="specs">
-          <div><dt>Technologie</dt><dd>Gap Waveguide, Ku-Band, Bandpassfilter, Leistungsteiler, Schlitzhohlleiter-Antennenarray</dd></div>
+          <div><dt>Technologie</dt><dd>Gap Waveguide, Ku-Band, Rotary Joint, Modenwandlung von TE<sub>10</sub> zu TM<sub>01</sub>, Bandpassfilter, Leistungsteiler, Slotted Waveguide Antenna Array</dd></div>
           <div><dt>Methoden</dt><dd>Systementwicklung, Komponentenentwurf, Test</dd></div>
         </dl>
       </article>
 
       <div class="project-grid">
-        <article class="project">
-          <h3>Drehkupplung mit Modenwandler</h3>
-          <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
-          <p>Eine neuartige Hohlleiter-Drehkupplung mit Modenwandler vom TE<sub>10</sub>-Mode im Rechteckhohlleiter zum TM<sub>01</sub>-Mode im Rundhohlleiter, in meiner Masterarbeit in Gap-Waveguide-Technologie entworfen.</p>
-          <img src="../assets/images/rotary-joint.jpg" alt="Zylindrische Drehkupplung aus Metall in einem Schraubstock, oben und unten mit je einem gelben Messkabel verbunden" width="1170" height="780" loading="lazy">
-          <dl class="specs">
-            <div><dt>Technologie</dt><dd>Gap Waveguide, Drehkupplung, Modenwandlung von TE<sub>10</sub> zu TM<sub>01</sub></dd></div>
-            <div><dt>Methoden</dt><dd>Komponentenentwurf, Test</dd></div>
-          </dl>
-        </article>
-
-        <article class="project">
+        <article class="project wide">
           <h3>V-Band-Frontend zur Drohnendetektion</h3>
           <p class="where"><b>Fraunhofer FHR</b> | 2021 – 2026 | Bonn, Deutschland</p>
-          <p>Ein HF-Frontend mit PLL-Signalerzeugung, entwickelt für ein Radarsystem, das als „Drohnenzaun“ Drohnen im städtischen Raum erkennt. Das Bild zeigt ein Antennenkonzept mit simulierten Richtdiagrammen.</p>
-          <a href="../assets/images/antenna-concept-v-band.png"><img src="../assets/images/antenna-concept-v-band.png" alt="Aufgeschnittenes Modell eines Gehäuses mit drei gebogenen Antennen, darunter zwei simulierte 3D-Richtdiagramme" width="879" height="586" loading="lazy"></a>
+          <p>Ein HF-Frontend mit PLL-Signalerzeugung, entwickelt für ein Radarsystem, das als „Drohnenzaun“ Drohnen im städtischen Raum erkennt.</p>
+          <div class="figures pair">
+            <figure>
+              <a href="../assets/images/antenna-concept-v-band.png"><img src="../assets/images/antenna-concept-v-band.png" alt="Aufgeschnittenes Modell eines Gehäuses mit drei gebogenen Antennen" width="655" height="275" loading="lazy"></a>
+              <figcaption>Antennenkonzept für das V-Band.</figcaption>
+            </figure>
+            <figure>
+              <a href="../assets/images/radiation-patterns-v-band.png"><img src="../assets/images/radiation-patterns-v-band.png" alt="Zwei simulierte 3D-Richtdiagramme mit Farbskalen in dBi" width="655" height="275" loading="lazy"></a>
+              <figcaption>Simulierte Richtdiagramme des Antennenkonzepts.</figcaption>
+            </figure>
+          </div>
           <dl class="specs">
             <div><dt>Technologie</dt><dd>V-Band, HF-Frontend, PLL-Signalerzeugung, Radar zur Drohnendetektion</dd></div>
             <div><dt>Methoden</dt><dd>Frontend-Entwicklung</dd></div>
@@ -221,7 +223,7 @@
         <li>
           <p class="dates">06.2018 – 03.2020 | Siegburg, Deutschland</p>
           <div>
-            <h3>Werkstudent, Funkkommunikation</h3>
+            <h3>Werkstudent, RF Communications</h3>
             <p class="where">Schönhofer Sales and Engineering GmbH</p>
             <p>Software Defined Radio, Peilantennen und Antennenmesstechnik.</p>
           </div>
@@ -237,7 +239,7 @@
         <li>
           <p class="dates">02.2016 – 09.2016 | Windeck, Deutschland</p>
           <div>
-            <h3>Praktikant Elektrotechnik, Industrietechnik</h3>
+            <h3>Praktikant Elektrotechnik, Betriebstechnik</h3>
             <p class="where">WMV Apparatebau GmbH</p>
             <p>Industrieautomation, Schaltschränke, Verdrahtung und elektrische Fehlersuche.</p>
           </div>

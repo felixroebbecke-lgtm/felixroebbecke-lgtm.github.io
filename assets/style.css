@@ -133,7 +133,7 @@ h1 span { white-space: nowrap; }
 .specs div + div { margin-top: 0.25rem; }
 .specs dt { color: var(--navy); font-weight: 700; }
 /* Pictures with captions: below each other on phones. On wider screens
-   the two share a row at equal height. */
+   two share a row at equal height. */
 .figures { display: grid; gap: 1.5rem; margin-top: 1.1rem; }
 .project .figures img { margin: 0; aspect-ratio: auto; }
 .collage { max-width: 746px; margin-top: 1.1rem; }
@@ -170,7 +170,9 @@ footer::before { content: ""; display: block; height: 1px; margin-bottom: 1rem; 
 @media (min-width: 44rem) {
   nav { order: 0; width: auto; margin-left: auto; font-size: inherit; }
   .project-grid { grid-template-columns: 1fr 1fr; }
-  .figures { grid-template-columns: 2.333fr 1.333fr; }
+  .hardware { grid-template-columns: 1.5fr 1.333fr; }
+  .hardware figure:last-child { grid-column: 1 / -1; }
+  .pair { grid-template-columns: 1fr 1fr; }
   .upright-first { grid-template-columns: 0.75fr 1.778fr; }
   .project-grid .wide { grid-column: 1 / -1; }
   .entries li { grid-template-columns: 1fr auto; }
