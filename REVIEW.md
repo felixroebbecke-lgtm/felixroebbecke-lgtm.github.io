@@ -43,17 +43,17 @@ There are no grey placeholders left. More pictures are optional. Please make sur
 
 | Project | Pictures on the website | Shape | Employer to ask | Cleared? |
 | --- | --- | --- | --- | --- |
-| Ku-band radar frontend | Rotary joint photo, microscope picture, simulation picture | Landscape | Fraunhofer FHR | |
-| mmWave MMIC mounting | Collage of models, S-parameters and field plots | Landscape | Fraunhofer FHR | |
-| V-band frontend for drone detection | Antenna concept, radiation patterns | Landscape, 3:2 | Fraunhofer FHR | |
-| Drone-controlled antenna test system | Two photos, labels covered | Any | Schönhofer | |
+| Ku-band radar frontend | Rotary joint photo, microscope picture, simulation picture | Landscape | Fraunhofer FHR | yes |
+| mmWave MMIC mounting | Collage of models, S-parameters and field plots | Landscape | Fraunhofer FHR | yes |
+| V-band frontend for drone detection | Antenna concept, radiation patterns | Landscape, 3:2 | Fraunhofer FHR | yes |
+| Drone-controlled antenna test system | Two photos, labels covered | Any | Schönhofer | yes |
 
 Please check these pictures:
 
-- Ku-band: the field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project?
-- Ku-band: do the pins in the microscope picture belong to this project?
-- mmWave MMIC mounting: is the collage described correctly, with a bond wire at the top and the stepped coplanar transition below it? Your CV still says "W-band" for this project.
-- V-band: does the antenna concept belong to the drone detection radar?
+- Ku-band: the field picture shows 40 to 60 GHz, but the project is Ku-band (12 to 18 GHz). Does it belong there, or to another project? Fine as is
+- Ku-band: do the pins in the microscope picture belong to this project? Yes, it is about gap waveguides
+- mmWave MMIC mounting: is the collage described correctly, with a bond wire at the top and the stepped coplanar transition below it? Your CV still says "W-band" for this project. CV is corrected. Yes, the description is correct.
+- V-band: does the antenna concept belong to the drone detection radar? Yes
 
 Photos should be at least 1600 pixels wide.
 
